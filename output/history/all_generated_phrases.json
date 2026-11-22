@@ -53591,7 +53591,399 @@
       "transliteration": "Bạn GIỮ máy GIÚP tôi nhé.",
       "category": "Phone Calls & Messages",
       "generated_at": "2026-11-21T01:54:48.591854"
+    },
+    {
+      "english": "I need a quiet room, please",
+      "vietnamese": "Tôi cần một phòng yên tĩnh, làm ơn",
+      "transliteration": "Tôi cần một phòng YÊN TĨNH, làm ơn",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Do you have a room for two?",
+      "vietnamese": "Khách sạn có phòng cho hai người không",
+      "transliteration": "Khách sạn có PHÒNG cho HAI NGƯỜI không",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Is there a king-size bed available?",
+      "vietnamese": "Khách sạn có giường cỡ king không",
+      "transliteration": "Khách sạn có giƯỜNG CỠ KING không",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Can I get a higher floor?",
+      "vietnamese": "Cho tôi xin ở tầng cao hơn được không",
+      "transliteration": "Cho tôi xin Ở TẦNG cao hơn được không",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Do you offer airport pickup?",
+      "vietnamese": "Khách sạn có đón tiễn sân bay không",
+      "transliteration": "Khách sạn có đón tiễn SÂN BAY không",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "What time is breakfast served?",
+      "vietnamese": "Bữa sáng được phục vụ lúc mấy giờ",
+      "transliteration": "Bữa SÁNG được PHỤC VỤ lúc mấy GIỜ",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Do you have parking for guests?",
+      "vietnamese": "Khách sạn có chỗ đậu xe cho khách không",
+      "transliteration": "Khách sạn có CHỖ đậu XE cho khách không",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I think I need an exam.",
+      "vietnamese": "Tôi nghĩ tôi cần được khám bệnh.",
+      "transliteration": "tôi NGHĨ tôi cần ĐƯỢC khám BỆNH",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Do you have evening appointments?",
+      "vietnamese": "Bác sĩ có khám vào buổi tối không?",
+      "transliteration": "bác sĩ có KHÁM vào BUỔI TỐI không",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Can I see a doctor right now?",
+      "vietnamese": "Cho tôi gặp bác sĩ ngay bây giờ được không?",
+      "transliteration": "cho tôi GẶP bác sĩ NGAY bây GIỜ được không",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I need a check for my blood pressure.",
+      "vietnamese": "Tôi muốn kiểm tra huyết áp giúp tôi.",
+      "transliteration": "tôi MUỐN kiểm TRA HUYẾT ÁP giúp tôi",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Where can I get a prescription filled?",
+      "vietnamese": "Tôi có thể mua thuốc theo đơn ở đâu?",
+      "transliteration": "tôi có THỂ mua THUỐC THEO đơn ở đâu",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Do you stock this medicine?",
+      "vietnamese": "Nhà thuốc có thuốc này không?",
+      "transliteration": "nhà THUỐC có THUỐC này không",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "How much does it cost here?",
+      "vietnamese": "Thuốc này bao nhiêu tiền ạ?",
+      "transliteration": "thuốc này BAO NHIÊU TIỀN ạ",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I can handle this, step by step.",
+      "vietnamese": "Tôi làm được, từng bước một.",
+      "transliteration": "Tôi LÀM ĐƯỢC, TỪNG BƯỚC MỘT.",
+      "category": "Confidence",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "My confidence grows with my effort.",
+      "vietnamese": "Sự tự tin của tôi lớn lên từ nỗ lực.",
+      "transliteration": "Sự TỰ TIN của tôi lớn LÊN từ NỖ LỰC.",
+      "category": "Confidence",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I trust my pace, not pressure.",
+      "vietnamese": "Tôi tin nhịp của mình, không phải áp lực.",
+      "transliteration": "Tôi TIN NHỊP của mình, không PHẢI áp lực.",
+      "category": "Confidence",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I’m allowed to be seen, today.",
+      "vietnamese": "Tôi được phép hiện diện, ngay hôm nay.",
+      "transliteration": "Tôi ĐƯỢC PHÉP hiện DIỆN, NGAY hôm nay.",
+      "category": "Confidence",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I say yes to myself, gently.",
+      "vietnamese": "Tôi đồng ý với chính mình, nhẹ nhàng thôi.",
+      "transliteration": "Tôi ĐỒNG Ý với CHÍNH mình, NHẸ NHÀNG thôi.",
+      "category": "Confidence",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I stand by my decisions.",
+      "vietnamese": "Tôi vững vàng với quyết định của mình.",
+      "transliteration": "Tôi VỮNG VÀNG với QUYẾT ĐỊNH của mình.",
+      "category": "Confidence",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I can ask for what I need.",
+      "vietnamese": "Tôi có thể nói thẳng tôi cần gì.",
+      "transliteration": "Tôi có THỂ nói THẲNG tôi CẦN gì.",
+      "category": "Confidence",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "What line do I take to get there?",
+      "vietnamese": "Tôi nên đi tuyến nào để đến đó?",
+      "transliteration": "Toi NEN đi TUYẾN nào để ĐẾN đó?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Is there a direct bus right now?",
+      "vietnamese": "Hiện có xe buýt thẳng không?",
+      "transliteration": "Hien CO xe BUÝT thẲNG không?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "How crowded is it at this time?",
+      "vietnamese": "Giờ này đông lắm không?",
+      "transliteration": "GiƠ này ĐÔng lắm không?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Where do I tap in for my fare?",
+      "vietnamese": "Mình chạm thẻ ở đâu để thanh toán?",
+      "transliteration": "Minh CHẠM thẺ ở ĐÂU để THANH TOÁN?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Does the metro accept contactless cards?",
+      "vietnamese": "Tàu điện ngầm có quẹt thẻ không?",
+      "transliteration": "Tau ĐIỆN NGẦM CÓ QUẸT thẻ không?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Is it safe to stand near the doors?",
+      "vietnamese": "Đứng gần cửa có an toàn không?",
+      "transliteration": "ĐỨng gần CỬA có AN toàn không?",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Please, stop here. I need this station.",
+      "vietnamese": "Cho tôi xuống ở đây nhé, tôi cần ga này.",
+      "transliteration": "CHO tôi XUỐng ở đây nhé, toi CẦN ga này.",
+      "category": "Public Transportation",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Joy shows up in small moments",
+      "vietnamese": "Niềm vui đến từ những khoảnh khắc nhỏ",
+      "transliteration": "Niềm vui ĐẾN từ những khoảnh khắc nhỏ",
+      "category": "Happiness",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I feel safe inside my own mind",
+      "vietnamese": "Tôi cảm thấy an toàn trong chính tâm trí mình",
+      "transliteration": "Tôi cảm THẤY an toàn trong chính TÂM trí mình",
+      "category": "Happiness",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I choose to notice good things",
+      "vietnamese": "Tôi chọn nhìn thấy điều tốt lành",
+      "transliteration": "Tôi CHỌN nhìn thấy điều TỐT lành",
+      "category": "Happiness",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Today I let kindness lead me",
+      "vietnamese": "Hôm nay tôi để lòng tốt dẫn lối",
+      "transliteration": "Hôm nay tôi để LÒNG tốt DẪN lối",
+      "category": "Happiness",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "My heart warms when I connect",
+      "vietnamese": "Trái tim tôi ấm lên khi kết nối",
+      "transliteration": "TRÁI tim tôi ẤM lên khi KẾT nối",
+      "category": "Happiness",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I’m enjoying real, simple conversations",
+      "vietnamese": "Tôi đang tận hưởng những cuộc trò chuyện giản dị thật",
+      "transliteration": "Tôi đang tận HƯỞNG những cuộc trò CHUYỆN giản dị thật",
+      "category": "Happiness",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I can rest without guilt today",
+      "vietnamese": "Hôm nay tôi có thể nghỉ ngơi mà không thấy tội lỗi",
+      "transliteration": "Hôm nay tôi có thể NGHỈ ngơi mà không thấy TỘI lỗi",
+      "category": "Happiness",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Let’s map tasks by role.",
+      "vietnamese": "Chúng ta phân việc theo từng vai trò nhé.",
+      "transliteration": "Chúng ta PHÂN việc THEO từng VAI trò nhé.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I want a clear step-by-step plan.",
+      "vietnamese": "Mình muốn có lộ trình rõ ràng từng bước.",
+      "transliteration": "Mình MUỐN có LỘ TRÌNH RÕ ràng TỪNG bước.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Can we lock the time today?",
+      "vietnamese": "Mình chốt khung giờ hôm nay được không?",
+      "transliteration": "Mình CHỐT khung GIỜ hôm NAY được không?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Let’s check priorities first, okay?",
+      "vietnamese": "Ta rà lại ưu tiên trước nhé, được không?",
+      "transliteration": "Ta RÀ lại ƯU TIÊN trước nhé, được không?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Let’s list options and pick one.",
+      "vietnamese": "Mình liệt kê vài phương án, rồi chọn phương án nhé.",
+      "transliteration": "Mình LIỆT KÊ vài PHƯƠNG án, RỒI chọn PHƯƠNG án nhé.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Should we plan a backup plan?",
+      "vietnamese": "Hay mình chuẩn bị phương án dự phòng luôn nhé?",
+      "transliteration": "Hay mình CHUẨN bị PHƯƠNG án DỰ phòng LUÔN nhé?",
+      "category": "Making Plans",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Let’s confirm who’s leading each part.",
+      "vietnamese": "Mình muốn rõ người dẫn dắt từng phần.",
+      "transliteration": "Mình MUỐN RÕ NGƯỜI DẪN dắt TỪNG phần.",
+      "category": "Making Plans",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I’d love to meet your family soon.",
+      "vietnamese": "Tôi rất muốn sớm gặp gia đình bạn.",
+      "transliteration": "Toi rat MUON som gap gia DINH ban.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Let’s walk somewhere quiet, just us.",
+      "vietnamese": "Mình đi dạo ở chỗ yên tĩnh thôi nhé.",
+      "transliteration": "Minh DI dao o cho yen TINH thoi nhe.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "How do you like to be loved?",
+      "vietnamese": "Bạn thích được yêu kiểu nào nhất?",
+      "transliteration": "Ban THICH duoc yeu KIEU nao NHAT?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Can I text you after dinner?",
+      "vietnamese": "Tôi nhắn bạn sau bữa tối được không?",
+      "transliteration": "Toi nhan ban sau BURa toi duoc KHONG?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Tell me what you’re excited about.",
+      "vietnamese": "Kể cho tôi nghe điều gì làm bạn háo hức nhé.",
+      "transliteration": "Ke cho toi NGHE dieu gi lam ban HA0 HUC nhe.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "We should take it slow, okay?",
+      "vietnamese": "Mình cứ từ từ thôi nhé, được không?",
+      "transliteration": "Minh cu TU TU thoi nhe, duoc KHONG?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "I notice your kindness, every time.",
+      "vietnamese": "Tôi để ý sự tử tế của bạn, lúc nào cũng vậy.",
+      "transliteration": "Toi de y su TU TE cua ban, luc NA0 cung vay.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Choose questions over quick answers",
+      "vietnamese": "Hãy chọn câu hỏi thay vì câu trả lời vội.",
+      "transliteration": "Hãy CHỌN câu hỏi thay vì câu trả lời vội.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Let silence teach you something",
+      "vietnamese": "Im lặng cũng dạy ta nhiều điều.",
+      "transliteration": "IM LẶNG cũng dạy ta nhiều điều.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Question your first instinct gently",
+      "vietnamese": "Hãy nhẹ nhàng kiểm tra bản năng đầu tiên của mình.",
+      "transliteration": "Hãy NHẸ NHÀNG kiểm tra bản năng đầu tiên của mình.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Small steps, wiser choices, daily",
+      "vietnamese": "Mỗi ngày một bước nhỏ, chọn khôn hơn một chút.",
+      "transliteration": "MỖI ngày một bước nhỏ, chọn KHÔN hơn một chút.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "See the whole picture, not one part",
+      "vietnamese": "Nhìn tổng thể, đừng chỉ nhìn một phần.",
+      "transliteration": "NHÌN tổng thể, đừng chỉ nhìn một phần.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Trust evidence more than rumors",
+      "vietnamese": "Tin bằng chứng hơn là nghe lời đồn.",
+      "transliteration": "TIN bằng chứng hơn là nghe lời đồn.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-22T00:50:03.955398"
+    },
+    {
+      "english": "Practice thinking before reacting",
+      "vietnamese": "Dừng một nhịp, rồi mới phản ứng.",
+      "transliteration": "DỪNG một NHỊP, rồi mới phản ỨNG.",
+      "category": "Wisdom",
+      "generated_at": "2026-11-22T00:50:03.955398"
     }
   ],
-  "last_updated": "2026-11-21T01:54:48.591854"
+  "last_updated": "2026-11-22T00:50:03.955398"
 }
