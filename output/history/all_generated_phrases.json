@@ -54767,7 +54767,399 @@
       "transliteration": "Minh DÙNG tiếng Việt để XỬ LÝ chuyện NHỎ thôi.",
       "category": "Purpose",
       "generated_at": "2026-11-24T05:06:38.213295"
+    },
+    {
+      "english": "Where can I get a boarding pass?",
+      "vietnamese": "Tôi lấy thẻ lên máy bay ở đâu?",
+      "transliteration": "Tôi lấy thẻ lên máy bay ở đâ̂u?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Is there a restroom near gate?",
+      "vietnamese": "Nhà vệ sinh ở gần cổng này không?",
+      "transliteration": "Nhà vẹ̣ sinh ở gần cỏng này không?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I need help at the check-in desk.",
+      "vietnamese": "Tôi cần giúp ở quầy check-in.",
+      "transliteration": "Tôi cần giúp ở quầy check-in.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Can I see the baggage rules?",
+      "vietnamese": "Cho tôi xem quy định hành lý được không?",
+      "transliteration": "Cho tôi xem quy định hành lý được không?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "My suitcase is overweight, what should I do?",
+      "vietnamese": "Vali của tôi bị quá cân, tôi phải làm sao?",
+      "transliteration": "Va-li của tôi bị quá cân, tôi phải làm sao?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Do I need to remove my liquids?",
+      "vietnamese": "Tôi có cần lấy riêng chất lỏng không?",
+      "transliteration": "Tôi có cần lấy riêng chất lỏng không?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Please tell me where security begins.",
+      "vietnamese": "Cho tôi biết an ninh bắt đầu ở đâu với.",
+      "transliteration": "Cho tôi biết an ninh bắt đầu ở đâu với.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Is there a sale today on this?",
+      "vietnamese": "Hôm nay có giảm giá cho mẫu này không?",
+      "transliteration": "Hom nay co giam gia cho mau nay khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Can I check the price per unit?",
+      "vietnamese": "Cho tôi xem giá theo đơn vị được không?",
+      "transliteration": "Cho toi xem gia theo don vi duoc khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "How long does this warranty cover?",
+      "vietnamese": "Bảo hành đến khi nào, tính cụ thể bao lâu vậy?",
+      "transliteration": "Bao hanh den khi nao, tinh cu the bao lau vay?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Is the listed price the final one?",
+      "vietnamese": "Giá niêm yết này đã là giá cuối chưa?",
+      "transliteration": "Gia niem yet nay da la gia cuoi chua?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "What’s the return policy, in plain terms?",
+      "vietnamese": "Quy định đổi trả thế nào, nói giúp tôi rõ ràng được không?",
+      "transliteration": "Quy dinh doi tra the nao, noi giup toi ro rang duoc khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Does this include any installation fees?",
+      "vietnamese": "Giá này có gồm phí lắp đặt không?",
+      "transliteration": "Gia nay co gom phi lap dat khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Are there extra charges at checkout?",
+      "vietnamese": "Sang phần thanh toán có phụ phí nào không?",
+      "transliteration": "Sang phan thanh toan co phu phi nao khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "What do people do on Grandma's birthday?",
+      "vietnamese": "Ngày sinh của bà, mọi người làm gì vậy?",
+      "transliteration": "Ngay sinh của bà, moi nguoi lam gi vay?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I want to learn proper table etiquette.",
+      "vietnamese": "Mình muốn học cách ăn uống cho đúng phép.",
+      "transliteration": "Mình muon hoc cach an uong cho dung phep.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "How do I say thanks in a family meal?",
+      "vietnamese": "Trong bữa cơm, em nói lời cảm ơn thế nào?",
+      "transliteration": "Trong bua com, em noi loi cam on the nao?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Do you greet relatives at each visit?",
+      "vietnamese": "Đến nhà họ, mình có cần chào hỏi từng người không?",
+      "transliteration": "Den nha ho, minh co can chao hoi tung nguoi khong?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "What gift is polite for an elder?",
+      "vietnamese": "Tặng quà cho người lớn tuổi, nên chọn gì cho lịch sự?",
+      "transliteration": "Tang qua cho nguoi lon tuoi, nen chon gi cho lich su?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Let’s watch a folk singing show together.",
+      "vietnamese": "Tối nay mình đi xem hát dân ca nhé.",
+      "transliteration": "Toi nay minh di xem hat dan ca nhe.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I love learning regional dialect words.",
+      "vietnamese": "Nghe tiếng địa phương, thú vị lắm.",
+      "transliteration": "Nghe tieng dia phuong, thu vi lam.",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I can start small and learn fast",
+      "vietnamese": "Tôi bắt đầu nhỏ thôi, rồi học nhanh dần.",
+      "transliteration": "Toi BẮT đầu NHỎ thôi, rồi HỌC nhanh DẦN.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I turn setbacks into feedback",
+      "vietnamese": "Tôi biến thất bại thành phản hồi hữu ích.",
+      "transliteration": "Toi BIẾN thất BẠI thành PHẢN hồi HỮU ích.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I choose one value to act on",
+      "vietnamese": "Hôm nay tôi chọn một giá trị để sống cho ra.",
+      "transliteration": "Hôm nay Toi CHỌN một GIÁ trị để SỐNG cho ra.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I speak to myself like a friend",
+      "vietnamese": "Tôi nói với bản thân như nói với một người bạn.",
+      "transliteration": "Toi NÓI với BẢN thân như NÓI với một NGƯỜI bạn.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I ask, what matters most right now?",
+      "vietnamese": "Tôi hỏi, chuyện gì quan trọng nhất ngay lúc này?",
+      "transliteration": "Toi HỎI, CHUYỆN gì QUAN trọng nhất NGAY lúc này?",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I set a realistic time limit",
+      "vietnamese": "Tôi đặt giới hạn thời gian hợp lý cho việc này.",
+      "transliteration": "Toi ĐẶT GIỚI hạn THỜI gian HỢP lý cho việc này.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I keep promises to myself",
+      "vietnamese": "Tôi giữ lời với chính mình, dù là việc nhỏ.",
+      "transliteration": "Toi GIỮ LỜI với CHÍNH mình, dù là VIỆC nhỏ.",
+      "category": "Self Improvement",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Can I get water, please?",
+      "vietnamese": "Cho tôi xin nước lọc được không?",
+      "transliteration": "Cho tôi xin NƯỚC lọc được không?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Do you have iced tea?",
+      "vietnamese": "Quán có trà đá không?",
+      "transliteration": "Quán có TRÀ đá không?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I’ll start with an appetizer.",
+      "vietnamese": "Cho tôi món khai vị trước nhé.",
+      "transliteration": "Cho tôi món KHAI VỊ trước nhé.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "What’s the chef’s fresh special?",
+      "vietnamese": "Món mới hôm nay của bếp là gì vậy?",
+      "transliteration": "Món mới hôm nay của bếp là gì vậy?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Can I have extra chili sauce?",
+      "vietnamese": "Cho tôi xin thêm nước tương ớt được không?",
+      "transliteration": "Cho tôi xin THÊM nước tương ỚT được không?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Is there a kids meal here?",
+      "vietnamese": "Quán có phần ăn cho bé không ạ?",
+      "transliteration": "Quán có PHẦN ăn cho bé không ạ?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I want it less salty, please.",
+      "vietnamese": "Cho tôi món này nhạt bớt được không?",
+      "transliteration": "Cho tôi món này nhạt BỚT được không?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Do you have a spare key?",
+      "vietnamese": "Bạn có chìa khóa dự phòng không?",
+      "transliteration": "Bạn có CHÌA KHÓA DỤ PHÒNG KHÔNG?",
+      "category": "Family & Home",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Can I hang the towel here?",
+      "vietnamese": "Mình treo khăn ở đây được không?",
+      "transliteration": "Mình TReo KHĂN Ở ĐÂY ĐƯỢC KHÔNG?",
+      "category": "Family & Home",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "The smoke alarm is beeping again.",
+      "vietnamese": "Còi báo khói lại kêu nữa rồi.",
+      "transliteration": "CỒI BÁO KHÓI lại KÊU NỮA RỒI.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Could you check the water heater?",
+      "vietnamese": "Bạn kiểm tra bình nóng lạnh giúp mình nhé.",
+      "transliteration": "Bạn KIỂM TRA BÌNH NÓNG LẠNH GIÚP mình nhé.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Do we lock the door at night?",
+      "vietnamese": "Ban đêm mình có cần khóa cửa không?",
+      "transliteration": "BAN ĐÊM mình có CẦN KHÓA CỬA KHÔNG?",
+      "category": "Family & Home",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Where is the extra toilet paper?",
+      "vietnamese": "Cuộn giấy vệ sinh dự trữ ở đâu vậy?",
+      "transliteration": "CUỘN GIẤY VỆ SINH DỰ TRỮ Ở ĐÂU VẬY?",
+      "category": "Family & Home",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I’ll wash the dishes after dinner.",
+      "vietnamese": "Tối nay mình rửa chén sau bữa ăn.",
+      "transliteration": "TỐI NAY mình RỬA CHÉN SAU BỮA ĂN.",
+      "category": "Family & Home",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I brew tea and read quietly",
+      "vietnamese": "Tôi pha trà, rồi đọc sách thật yên tĩnh.",
+      "transliteration": "Toi PHA TRA, roi DOC SACH THAT YEN TINH.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I take long walks on Sundays",
+      "vietnamese": "Tôi đi bộ lâu vào ngày Chủ nhật.",
+      "transliteration": "Toi DI BO LAU VAO NGAY CHU NHAT.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I try new street food weekly",
+      "vietnamese": "Tôi thử món ăn đường phố mới mỗi tuần.",
+      "transliteration": "Toi THU MON AN DUONG PHO MOI MOI TUAN.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I paint small canvases after work",
+      "vietnamese": "Tôi vẽ vài bức tranh nhỏ sau giờ làm.",
+      "transliteration": "Toi VE VAI BUC TRANH NHU SAU GIO LAM.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I organize my photos into albums",
+      "vietnamese": "Tôi sắp xếp ảnh lại vào từng album.",
+      "transliteration": "Toi SAP XEP ANH LAI VAO TUNG ALBUM.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I do a puzzle while it rains",
+      "vietnamese": "Trời mưa, tôi làm xếp hình cho vui.",
+      "transliteration": "TroI MUA, Toi LAM XEP HINH CHO VUI.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I practice Vietnamese with my neighbors",
+      "vietnamese": "Tôi luyện tiếng Việt với hàng xóm.",
+      "transliteration": "Toi LUYEN TIENG VIET VOI HANG XOM.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Pause, then choose what fits.",
+      "vietnamese": "Dừng lại, rồi chọn điều phù hợp.",
+      "transliteration": "Dung LAI, roi chon DIEU phu hop.",
+      "category": "Balance",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I ground myself before speaking.",
+      "vietnamese": "Tôi làm mình vững lại trước khi nói.",
+      "transliteration": "Toi lam MInh VUNG lai TRUOC khi noi.",
+      "category": "Balance",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Too much, I simplify right now.",
+      "vietnamese": "Quá nhiều, tôi giản lược ngay bây giờ.",
+      "transliteration": "Qua NHIeU, toi gian LUOC ngay BI gio.",
+      "category": "Balance",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "Light effort, steady results, please.",
+      "vietnamese": "Ít áp lực, kết quả bền bỉ thôi.",
+      "transliteration": "It AP luc, ket QUA ben BI thoi.",
+      "category": "Balance",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I let both sides be true.",
+      "vietnamese": "Tôi cho cả hai phía đều đúng.",
+      "transliteration": "Toi cho ca HAI PHIA deu DUNG.",
+      "category": "Balance",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I balance rest with responsibility.",
+      "vietnamese": "Tôi cân bằng nghỉ ngơi với trách nhiệm.",
+      "transliteration": "Toi CAN bang nghi NGƠI voi TRACH nhiem.",
+      "category": "Balance",
+      "generated_at": "2026-11-25T03:57:38.891548"
+    },
+    {
+      "english": "I stop before stress takes over.",
+      "vietnamese": "Tôi dừng lại trước khi căng thẳng lấn át.",
+      "transliteration": "Toi DUNG lai TRUOC khi CANG thang lan AT.",
+      "category": "Balance",
+      "generated_at": "2026-11-25T03:57:38.891548"
     }
   ],
-  "last_updated": "2026-11-24T05:06:38.213295"
+  "last_updated": "2026-11-25T03:57:38.891548"
 }
