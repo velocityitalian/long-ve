@@ -679,7 +679,39 @@
     {
       "category": "Celebrations & Parties",
       "date": "2026-11-30"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Cultural Traditions",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-01"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-01"
     }
   ],
-  "last_updated": "2026-11-30T02:22:20.138347"
+  "last_updated": "2026-12-01T09:42:32.779502"
 }
