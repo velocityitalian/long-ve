@@ -58687,7 +58687,399 @@
       "transliteration": "Nha gon GANG giup toi BINH TAM hon",
       "category": "Happiness",
       "generated_at": "2026-12-04T10:30:51.707517"
+    },
+    {
+      "english": "Is there a late night bus nearby?",
+      "vietnamese": "Có xe buýt đêm muộn nào gần đây không?",
+      "transliteration": "Có xe BUÝT đêm MUỘN nào gần ĐÂY không?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "How do I find the right entrance?",
+      "vietnamese": "Lối vào đúng ở đây là chỗ nào?",
+      "transliteration": "LỐI vào đúng ở đây là chỗ nào?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Does this bus have free Wi-Fi?",
+      "vietnamese": "Xe buýt này có Wi-Fi miễn phí không?",
+      "transliteration": "Xe BUÝT này có Wi-FI MIỄN PHÍ không?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Can I pay with coins and cash?",
+      "vietnamese": "Mình trả bằng tiền mặt được không?",
+      "transliteration": "Mình TRẢ bằng TIỀN mặt được không?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Is there room for two bags?",
+      "vietnamese": "Có chỗ để hai cái túi không?",
+      "transliteration": "Có CHỖ để HAI cái TÚI không?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "What time does the line start running?",
+      "vietnamese": "Tuyến này bắt đầu chạy từ mấy giờ?",
+      "transliteration": "Tuyến này BẮT đầu CHẠY từ mấy GIỜ?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Do I need to validate my ticket?",
+      "vietnamese": "Tôi có cần bấm vé không?",
+      "transliteration": "Tôi có CẦN bấm VÉ không?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Choose what’s worth repeating",
+      "vietnamese": "Chọn điều đáng để lặp lại",
+      "transliteration": "Chọn điều đáng để lặp lại",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Quiet mind, sharp decisions",
+      "vietnamese": "Tâm yên, quyết định sáng suốt",
+      "transliteration": "Tâm YÊN, quyết định sáng suốt",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Wisdom starts with noticing reality",
+      "vietnamese": "Trí tuệ bắt đầu từ việc nhìn ra sự thật",
+      "transliteration": "Trí tuệ bắt đầu từ việc NHÌN ra sự thật",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Don’t confuse busy with wise",
+      "vietnamese": "Đừng nhầm bận rộn với khôn ngoan",
+      "transliteration": "Đừng nhầm BẬN rộn với khôn ngoan",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Let facts cool your emotions",
+      "vietnamese": "Cho sự thật làm nguội cảm xúc",
+      "transliteration": "Cho sự thật làm NGUỘI cảm xúc",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Ask, then verify the source",
+      "vietnamese": "Hỏi rồi kiểm chứng nguồn tin",
+      "transliteration": "Hỏi rồi KIỂM chứng nguồn tin",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Make room for new evidence",
+      "vietnamese": "Tạo chỗ cho bằng chứng mới",
+      "transliteration": "Tạo chỗ cho bằng CHỨNG mới",
+      "category": "Wisdom",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Quick sync, then we book it",
+      "vietnamese": "Chốt nhanh một buổi, rồi mình đặt lịch nhé.",
+      "transliteration": "Chốt NHANH một buổi, rồi mình đặt lịch nhé.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "What do you want as priority?",
+      "vietnamese": "Bạn ưu tiên điều gì trước tiên?",
+      "transliteration": "Bạn ƯU TIÊN điều gì TRƯỚC TIÊN?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Let’s pick a deadline together",
+      "vietnamese": "Mình chốt hạn cuối cùng một lúc nhé.",
+      "transliteration": "Mình CHỐT hạn cuối CÙNG một lúc nhé.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Can we draft a rough agenda?",
+      "vietnamese": "Mình soạn nhanh một agenda sơ bộ được không?",
+      "transliteration": "Mình SOẠN nhanh một agenda sơ bộ ĐƯỢC không?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "I’ll handle the booking, you confirm",
+      "vietnamese": "Bạn giữ xác nhận, còn mình lo việc đặt chỗ.",
+      "transliteration": "Bạn GIỮ xác nhận, còn mình LO việc đặt chỗ.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Should we start with the hardest part?",
+      "vietnamese": "Mình bắt đầu từ phần khó nhất nhé, được chứ?",
+      "transliteration": "Mình BẮT đầu từ phần khó nhất nhé, ĐƯỢC chứ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Where will we meet, exactly?",
+      "vietnamese": "Địa điểm gặp mình chốt ở đâu cho cụ thể?",
+      "transliteration": "Địa điểm gặp mình CHỐT ở đâu cho CỤ THỂ?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "How was your day, thật sự?",
+      "vietnamese": "Hôm nay của em sao rồi, thật sự thế nào?",
+      "transliteration": "Hom nay cua em sao roi, THAT SU the nao?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "I’d love to know what you want.",
+      "vietnamese": "Anh muốn biết điều em thật sự mong muốn.",
+      "transliteration": "Anh muon biet dieu em THAT SU mong muon",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Want to grab a coffee, no rush?",
+      "vietnamese": "Em muốn uống cà phê không, mình nói chuyện nhẹ nhàng thôi?",
+      "transliteration": "Em muon uong CA PHE khong, minh noi chuyen nhe nha nhoi",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Your voice sounds like home.",
+      "vietnamese": "Giọng của em làm anh thấy như ở nhà.",
+      "transliteration": "Giong cua em lam anh thay nhu o nha",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "I’m thinking of you right now.",
+      "vietnamese": "Giờ này anh vẫn đang nghĩ về em.",
+      "transliteration": "Gio nay anh VAN dang nghi ve em",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Let’s try that little street food place.",
+      "vietnamese": "Mình thử quán ăn vặt ở con hẻm đó nha.",
+      "transliteration": "Minh THU quan an vat o con hem DO nha",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Tell me, what makes you smile lately?",
+      "vietnamese": "Dạo này điều gì làm em cười nhiều vậy?",
+      "transliteration": "Dao nay dieu gi lam em CUOI nhieu vay",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Be patient, listen all the way",
+      "vietnamese": "Hãy kiên nhẫn, lắng nghe đến cùng",
+      "transliteration": "Hãy KIÊN NHẪN, LẮNG NGHE đến CÙNG",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Say it gently, even with boundaries",
+      "vietnamese": "Nói nhẹ nhàng, nhưng đặt ranh giới rõ ràng",
+      "transliteration": "NÓI NHẸ NHÀNG, nhưng ĐẶT ranh GIỚI rõ RÀNG",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Clean up after yourself, please",
+      "vietnamese": "Nhớ dọn dẹp gọn gàng sau khi dùng nhé",
+      "transliteration": "NHỚ dọn DẸP gọn GÀNG sau khi DÙNG nhé",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Notice when someone’s overwhelmed",
+      "vietnamese": "Nhìn thấy lúc ai đó đang quá tải",
+      "transliteration": "NHÌN THẤY lúc ai đó đang QUÁ TẢI",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Offer help without making them ask",
+      "vietnamese": "Chủ động giúp, đừng bắt họ phải nhờ",
+      "transliteration": "CHỦ ĐỘNG giúp, đừng bắt họ phải NHỜ",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Thank the team, not just one person",
+      "vietnamese": "Cảm ơn cả nhóm, đừng chỉ khen một người",
+      "transliteration": "CẢM ƠN CẢ nhóm, đừng CHỈ khen MỘT người",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Keep your voice calm in conflict",
+      "vietnamese": "Giữ giọng điềm tĩnh khi có mâu thuẫn",
+      "transliteration": "GIỮ giọng ĐIỀM TĨNH khi có MÂU THUẪN",
+      "category": "Kindness",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Can you share your availability?",
+      "vietnamese": "Bạn cho mình biết thời gian bạn rảnh được không?",
+      "transliteration": "Bạn cho mình BIẾT thời gian bạn rảnh được không?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Let’s book a quick room.",
+      "vietnamese": "Mình đặt phòng họp nhanh giúp bạn được không?",
+      "transliteration": "Mình ĐẶT phòng họp nhanh giúp bạn được không?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Please send the invoice today.",
+      "vietnamese": "Bạn gửi giúp mình hóa đơn hôm nay nhé.",
+      "transliteration": "Bạn gửi giúp mình HÓA ĐƠN hôm nay nhé.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "I need to update the spreadsheet.",
+      "vietnamese": "Mình cần cập nhật bảng tính ngay bây giờ.",
+      "transliteration": "Mình CẦN cập nhật bảng tính ngay bây giờ.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Could we align roles for this?",
+      "vietnamese": "Mình muốn chốt lại vai trò của từng người cho việc này.",
+      "transliteration": "Mình muốn CHỐT lại VAI TRÒ của từng người cho việc này.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "I’ll draft a reply for you.",
+      "vietnamese": "Mình soạn giúp bạn một câu trả lời nhé.",
+      "transliteration": "Mình SOẠN giúp bạn một câu trả lời nhé.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "I’ll handle the stakeholder follow-up.",
+      "vietnamese": "Mình sẽ làm phần theo dõi với các bên liên quan.",
+      "transliteration": "Mình sẽ LÀM phần theo dõi với các bên liên quan.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "I need food, like right now.",
+      "vietnamese": "Mình cần ăn gấp, liền luôn.",
+      "transliteration": "Mình CẦN ăn gấp, LIỀN luôn.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "This is so good, no joke.",
+      "vietnamese": "Ngon thiệt đó, không đùa đâu.",
+      "transliteration": "NGON thiệt đó, không đùa ĐÂU.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Come with me, trust me.",
+      "vietnamese": "Đi với tui, tin đi.",
+      "transliteration": "Đi với TUI, TIN đi.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "You’re taking forever, seriously.",
+      "vietnamese": "Lâu vãi luôn đó, thiệt tình.",
+      "transliteration": "LÂU vãi luôn đó, THIỆT tình.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "I’ll handle it, don’t stress.",
+      "vietnamese": "Để tui lo, đừng stress.",
+      "transliteration": "ĐỂ tui lo, đừng STRESS.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "What’s the deal with this place?",
+      "vietnamese": "Chỗ này sao vậy, nói nghe.",
+      "transliteration": "Chỗ này SAO vậy, nói NGHE.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "That price is wild, wow.",
+      "vietnamese": "Giá đó á, mắc phát điên luôn.",
+      "transliteration": "GIÁ đó á, mắc phát ĐIÊN luôn.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Exhale, and soften your day.",
+      "vietnamese": "Thở ra, rồi làm dịu cả ngày của bạn.",
+      "transliteration": "Thở RA, rồi làm dịu cả ngày của bạn.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Notice your feet, feel grounded.",
+      "vietnamese": "Hãy chú ý bàn chân, cảm thấy vững vàng.",
+      "transliteration": "Hãy chú Ý BÀN CHÂN, cảm thấy vững vàng.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Quiet your mind with one kind task.",
+      "vietnamese": "Làm một việc tử tế thôi, để lòng yên lại.",
+      "transliteration": "Làm một VIỆC TỬ TẾ thôi, để lòng yên lại.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Before replying, breathe once.",
+      "vietnamese": "Trước khi trả lời, hãy hít thở một lần.",
+      "transliteration": "Trước khi TRẢ LỜI, hãy hít thở một lần.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Let silence do its work.",
+      "vietnamese": "Hãy để sự im lặng làm việc của nó.",
+      "transliteration": "Hãy để SỰ IM LẶNG làm việc của nó.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Straighten up, feel your calm.",
+      "vietnamese": "Ngồi thẳng dậy một chút, cảm nhận bình an.",
+      "transliteration": "Ngồi thẳng dậy một chút, cảm nhận bình an.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T02:46:06.390970"
+    },
+    {
+      "english": "Choose gentle words, even today.",
+      "vietnamese": "Chọn lời nói nhẹ nhàng, kể cả hôm nay.",
+      "transliteration": "Chọn LỜI NÓI nhẹ nhàng, kể cả hôm nay.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T02:46:06.390970"
     }
   ],
-  "last_updated": "2026-12-04T10:30:51.707517"
+  "last_updated": "2026-12-05T02:46:06.390970"
 }
