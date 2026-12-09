@@ -60255,7 +60255,399 @@
       "transliteration": "Chỉ cần tiến thêm một chút là thấy tuyệ̂t vời.",
       "category": "Joy",
       "generated_at": "2026-12-08T06:58:42.674380"
+    },
+    {
+      "english": "I owe you a clean apology.",
+      "vietnamese": "Tôi nợ bạn một lời xin lỗi cho rõ ràng.",
+      "transliteration": "Toi NỢ bạn môt lời xin LỖi cho RÕ ràng.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’ll stop repeating what hurt you.",
+      "vietnamese": "Tôi sẽ không lặp lại điều làm bạn đau lòng nữa.",
+      "transliteration": "Toi sẽ KHÔNG lặp lại ĐIỀU làm bạn đau LÒNG nữa.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Please let me fix my mistake.",
+      "vietnamese": "Làm ơn cho tôi cơ hội sửa sai.",
+      "transliteration": "Làm ơn cho toi CƠ hội SỬA sai.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I get it, that was unfair to you.",
+      "vietnamese": "Tôi hiểu, thế là không công bằng với bạn.",
+      "transliteration": "Toi HIỂU, THẾ là KHÔNG công BẰNG với bạn.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’ll respect your space, no pressure.",
+      "vietnamese": "Tôi sẽ tôn trọng khoảng cách của bạn, không gây áp lực.",
+      "transliteration": "Toi sẽ TÔN TRỌNG khoảng CÁCH của bạn, KHÔNG gây áp LỰC.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’m sorry I didn’t think it through.",
+      "vietnamese": "Tôi xin lỗi vì đã không nghĩ thấu đáo trước khi nói.",
+      "transliteration": "Toi xin LỖI vì đã không NGHĨ thấu ĐÁO trước khi nói.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I hear you. I won’t argue.",
+      "vietnamese": "Tôi nghe bạn rồi. Tôi không cãi nữa.",
+      "transliteration": "Toi NGHE bạn rồi. Toi KHÔNG CÃI nữa.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Is there a trial or sample?",
+      "vietnamese": "Có bản dùng thử hoặc mẫu thử không?",
+      "transliteration": "Có bản DÙNG THỬ hoặc MẪU THỬ không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Can I ask about the quality?",
+      "vietnamese": "Tôi có thể hỏi về chất lượng được không?",
+      "transliteration": "Tôi có thể hỏi về CHẤT LƯỢNG được không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "What brands are similar to this?",
+      "vietnamese": "Những hãng nào tương tự như cái này?",
+      "transliteration": "Những HÃNG nào TƯƠNG TỰ như cái này?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Does it come with free accessories?",
+      "vietnamese": "Nó có kèm phụ kiện miễn phí không?",
+      "transliteration": "Nó có KÈM phụ kiện MIỄN PHÍ không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Is the size exactly as listed?",
+      "vietnamese": "Kích thước có đúng như ghi không?",
+      "transliteration": "KÍCH THƯỚC có ĐÚNG như ghi không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Is this price for the base model?",
+      "vietnamese": "Giá này là cho phiên bản cơ bản đúng không?",
+      "transliteration": "Giá này là cho PHIÊN BẢN cơ bản ĐÚNG không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Can you tell me the unit material?",
+      "vietnamese": "Cho tôi biết chất liệu của sản phẩm này nhé?",
+      "transliteration": "Cho tôi biết CHẤT LIỆU của sản phẩm này nhé?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I feel homesick today, honestly",
+      "vietnamese": "Hôm nay tôi nhớ nhà thật sự.",
+      "transliteration": "Hom NAY toi nho NHA THAT su",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Your kindness made me emotional",
+      "vietnamese": "Sự tử tế của bạn làm tôi nghẹn ngào.",
+      "transliteration": "Su TU TE cua ban lam toi NGHEN GAO",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’m frustrated, but I’m trying",
+      "vietnamese": "Tôi hơi bực mình, nhưng tôi vẫn cố.",
+      "transliteration": "ToI HOI buc MINH, nhung toi VAN co",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I feel sharp, ready to go",
+      "vietnamese": "Tôi thấy mình tỉnh táo lắm, sẵn sàng rồi.",
+      "transliteration": "ToI thay MINH tinh TAO lam, san sANG roi",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "That smell instantly calmed me",
+      "vietnamese": "Mùi đó làm tôi bình tĩnh ngay.",
+      "transliteration": "Mui do lam toi BINH tINH NGAY",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I feel uneasy about the timing",
+      "vietnamese": "Tôi thấy không yên về thời điểm này.",
+      "transliteration": "Toi thay khong YEN ve THOI DIEM nay",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’m grateful for the small details",
+      "vietnamese": "Tôi cảm ơn vì những chi tiết nhỏ đó.",
+      "transliteration": "Toi CAM ON vi NHUNG chi TIET nho do",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I return to my breath, gently.",
+      "vietnamese": "Tôi trở về với hơi thở, thật nhẹ nhàng.",
+      "transliteration": "Toi tro ve voi hoi tho, that nhe nhang.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Let me feel my emotions fully.",
+      "vietnamese": "Hãy để tôi cảm nhận cảm xúc của mình trọn vẹn.",
+      "transliteration": "Hay de toi cam nhan cam xuc cua minh tron ven.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’m here, and that’s enough.",
+      "vietnamese": "Tôi đang ở đây, và như thế là đủ.",
+      "transliteration": "Toi dang o day, va nhu the la du.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I unclench my brow, relaxing.",
+      "vietnamese": "Tôi thả lỏng trán, buông căng ra.",
+      "transliteration": "Toi tha long tran, buong căng ra.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I watch my thoughts like clouds.",
+      "vietnamese": "Tôi quan sát ý nghĩ như mây trôi qua.",
+      "transliteration": "Toi quan sat y nghi nhu may tro qua.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I feel the space around me.",
+      "vietnamese": "Tôi cảm nhận khoảng không quanh mình.",
+      "transliteration": "Toi cam nhan khoang khong quanh minh.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Soft eyes, soft mind, now.",
+      "vietnamese": "Mắt dịu lại, tâm dịu lại, ngay bây giờ.",
+      "transliteration": "Mat diu lai, tam diu lai, ngay bay gio.",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Looks like clouds are thickening, huh?",
+      "vietnamese": "Trời có vẻ nhiều mây lên rồi nhỉ?",
+      "transliteration": "TROI co ve NHIEU may len roi nhỉ?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Is it getting warmer out there?",
+      "vietnamese": "Ngoài này bắt đầu ấm hơn chưa?",
+      "transliteration": "NGOÀI này BẮT đầu Ấm hơn chưa?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "My phone says high UV today.",
+      "vietnamese": "Điện thoại báo hôm nay tia UV cao.",
+      "transliteration": "Dien thoai BAO hom nay tia UV cao.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "It feels dry today, doesn’t it?",
+      "vietnamese": "Hôm nay khô ghê, đúng không?",
+      "transliteration": "HOM nay KO ghe, dung khong?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Do you hear it raining already?",
+      "vietnamese": "Bạn có nghe mưa ngoài kia chưa?",
+      "transliteration": "BAN co NGHE MƯA ngoai kia chua?",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "The sunlight is harsh, wow.",
+      "vietnamese": "Nắng gắt thật đấy.",
+      "transliteration": "NẮNG GẮT thật ĐẤY.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’m sweating already, early.",
+      "vietnamese": "Mình đổ mồ hôi rồi, sáng sớm vậy.",
+      "transliteration": "MINH DO mo HOI roi, SANG SOM vay.",
+      "category": "Weather & Small Talk",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "How do I deposit money safely?",
+      "vietnamese": "Làm sao để nộp tiền an toàn, bạn ơi?",
+      "transliteration": "lam sao de nop TIEN an toan, ban oi",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I want a joint account.",
+      "vietnamese": "Tôi muốn mở tài khoản chung, được không?",
+      "transliteration": "toi muon mo tai KHOAN CHUNG, duoc khong",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Can I change my PIN today?",
+      "vietnamese": "Mình đổi mã PIN ở đây được không?",
+      "transliteration": "minh doi ma PIN o day duoc khong",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Where can I get a cashier’s check?",
+      "vietnamese": "Ngân hàng mình có làm séc ngân hàng không?",
+      "transliteration": "ngan hang minh co lam sec NGAN HANG khong",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Does this branch handle international cards?",
+      "vietnamese": "Chi nhánh này có hỗ trợ thẻ quốc tế không?",
+      "transliteration": "chi nhanh nay co ho tro THE quoc TE khong",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Can you help me with a chargeback?",
+      "vietnamese": "Bạn có hướng dẫn tranh chấp giao dịch thẻ không?",
+      "transliteration": "ban co huong dan TRANH CHAP giao dich THE khong",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’m paying cash, where should I go?",
+      "vietnamese": "Tôi nộp tiền mặt, tôi làm ở quầy nào ạ?",
+      "transliteration": "toi nop TIEN MAT, toi lam o QUAY nao a",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I signed up for a class",
+      "vietnamese": "Tôi vừa đăng ký một lớp rồi",
+      "transliteration": "tôi VỪA đăng KÝ mỘt lỚp rỒi",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’m trying to run smoother",
+      "vietnamese": "Mình đang cố chạy mượt hơn",
+      "transliteration": "mÌnh đang CỐ chẠy mƯỢt hƠn",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I cool down with slow walking",
+      "vietnamese": "Tôi thả lỏng bằng cách đi bộ chậm",
+      "transliteration": "tôi thẢ LỎNG bẰng cÁch đi bỘ chẬm",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "My shoulder feels tight today",
+      "vietnamese": "Hôm nay vai tôi thấy căng",
+      "transliteration": "hÔm nay vai tôi thẤy CĂng",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I’m practicing breathing through effort",
+      "vietnamese": "Tôi đang tập thở khi gắng sức",
+      "transliteration": "tôi đang tẬp thỞ khi gẮng sức",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Let’s do a quick mobility warm-up",
+      "vietnamese": "Làm một bài khởi động linh hoạt nhanh nhé",
+      "transliteration": "lÀm mỘt bÀi khỞi ĐỘng linh HOẠt nhanh nhé",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "I sweat, but my form stays clean",
+      "vietnamese": "Tôi đổ mồ hôi, nhưng kỹ thuật vẫn chuẩn",
+      "transliteration": "tôi đỔ mỒ hÔi, nhưng kỹ THUẬt vẪn chUẨn",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Flip the problem, solve the need",
+      "vietnamese": "Lật ngược vấn đề, đáp ứng đúng nhu cầu",
+      "transliteration": "Lat ngược van đề, dap ung dung nhu cau",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Design from discomfort, not from data",
+      "vietnamese": "Thiết kế từ sự khó chịu, không chỉ từ dữ liệu",
+      "transliteration": "Thiet ke từ su kho chiu, khong chi từ du lieu",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Let a walk rewrite your thinking",
+      "vietnamese": "Đi bộ một vòng, cho đầu óc đổi hướng",
+      "transliteration": "Di bo một vong, cho dau óc doi huong",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Use constraints to shape the experiment",
+      "vietnamese": "Dùng ràng buộc để định hình thử nghiệm",
+      "transliteration": "Dung rang buoc de dinh hinh thu nghiem",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Turn questions into mini challenges",
+      "vietnamese": "Biến câu hỏi thành thử thách nhỏ",
+      "transliteration": "Bien cau hoi thanh thu thach nho",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Prototype with paper, then with people",
+      "vietnamese": "Làm mẫu bằng giấy trước, rồi thử với người dùng",
+      "transliteration": "Lam mau bang giay truoc, roi thu voi nguoi dung",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T05:15:32.777572"
+    },
+    {
+      "english": "Steal inspiration from strangers, not trends",
+      "vietnamese": "Lấy cảm hứng từ người lạ, không chỉ từ trào lưu",
+      "transliteration": "Lay cam hung từ nguoi la, khong chi từ trao luu",
+      "category": "Creativity",
+      "generated_at": "2026-12-09T05:15:32.777572"
     }
   ],
-  "last_updated": "2026-12-08T06:58:42.674380"
+  "last_updated": "2026-12-09T05:15:32.777572"
 }
