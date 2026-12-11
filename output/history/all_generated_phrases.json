@@ -61039,7 +61039,399 @@
       "transliteration": "Việc này thì tôi LIÊN HỆ với ai ạ?",
       "category": "Meeting People & Greetings",
       "generated_at": "2026-12-10T09:09:34.461035"
+    },
+    {
+      "english": "I belong here, right now.",
+      "vietnamese": "Tôi thuộc về nơi này ngay bây giờ.",
+      "transliteration": "Tôi THUỘC về NƠI NÀY NGAY BÂY GIỜ",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I trust my gut, not myths.",
+      "vietnamese": "Tôi tin cảm giác của mình, không tin vào những điều bịa đặt.",
+      "transliteration": "Tôi TIN CẢM GIÁC CỦA MÌNH, KHÔNG TIN VÀO NHŨ̃NG ĐIỀU BIẠ ĐẶT",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I can start without feeling ready.",
+      "vietnamese": "Tôi có thể bắt đầu dù chưa sẵn sàng.",
+      "transliteration": "Tôi CÓ THỂ BẮT ĐẦU DÙ CHƯA SÃ̃N SÀNG",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "My presence is enough.",
+      "vietnamese": "Sự hiện diện của tôi đã đủ rồi.",
+      "transliteration": "SỰ HIỆN DIỆN CỦA TÔI ĐÃ ĐỦ RỒI",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I speak with warmth, not fear.",
+      "vietnamese": "Tôi nói bằng sự ấm áp, không bằng nỗi sợ.",
+      "transliteration": "Tôi NÓI BẰNG SỰ ẤM ÁP, KHÔNG BẰNG NỖI SỢ",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I can be awkward and authentic.",
+      "vietnamese": "Tôi có thể vụng về mà vẫn thật lòng.",
+      "transliteration": "Tôi CÓ THỂ VỤNG VỀ MÀ VẪN THẬT LÒ̀NG",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I don’t need to impress anyone.",
+      "vietnamese": "Tôi không cần phải gây ấn tượng với ai.",
+      "transliteration": "Tôi KHÔNG CẦN PHẢI GÂY ẤN TƯỢNG VỚI AI",
+      "category": "Confidence",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Happiness feels like home in me",
+      "vietnamese": "Hạnh phúc giống như nhà trong lòng tôi",
+      "transliteration": "hanH PHÚC giốNG như NHÀ TRONG LÒNG tôI",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I choose gratitude before I speak",
+      "vietnamese": "Tôi chọn biết ơn trước khi mở lời",
+      "transliteration": "tôI CHọN BIếT Ơn TRướC khi MỞ LỜI",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I let compliments land and stick",
+      "vietnamese": "Tôi cho lời khen ở lại trong lòng",
+      "transliteration": "tôI CHO LỜI KEN Ở LạI TRONG LÒNG",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "My laughter is medicine, today",
+      "vietnamese": "Tiếng cười của tôi là liều thuốc hôm nay",
+      "transliteration": "TIếNG CườI CủA tôI là LIềU THUốC hôm NAy",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I celebrate progress, not perfection",
+      "vietnamese": "Tôi mừng sự tiến bộ, không cần hoàn hảo",
+      "transliteration": "tôI MỪNG Sự TIếN BỘ, không CầN HOÀN HẢO",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I talk softly to my worries",
+      "vietnamese": "Tôi nói nhẹ với những nỗi lo",
+      "transliteration": "tôI NÓI NHẸ VỚI nhữNG NỖI LO",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Simplicity makes my day brighter",
+      "vietnamese": "Sự giản dị làm ngày của tôi sáng hơn",
+      "transliteration": "Sự GIẢN Dị LàM NGÀy CủA tôI SÁNG HƠN",
+      "category": "Happiness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Let’s pick a target date",
+      "vietnamese": "Hãy chọn một ngày mục tiêu nhé.",
+      "transliteration": "Hay chon mot ngay MUC TIEU nhe.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "What are your must-haves?",
+      "vietnamese": "Bạn muốn những yêu cầu bắt buộc gì?",
+      "transliteration": "Ban muon nhung yeu cau BAT BUOC gi?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Let’s plan around your schedule",
+      "vietnamese": "Mình sẽ lên kế hoạch theo lịch của bạn.",
+      "transliteration": "Minh se len ke hoach theo lich cua ban.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Should we assign a timekeeper?",
+      "vietnamese": "Mình có nên chỉ định một người canh giờ không?",
+      "transliteration": "Minh co nen chi dinh mot nguoi canh GIO khong?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Let’s reserve buffer time",
+      "vietnamese": "Ta nên chừa thời gian dự phòng.",
+      "transliteration": "Ta nen chua thoi gian DU PHONG.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Can we confirm the contact list?",
+      "vietnamese": "Mình cần xác nhận danh sách người liên hệ.",
+      "transliteration": "Minh can xac nhan danh sach nguoi lien he.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Let’s break it into quick phases",
+      "vietnamese": "Chúng ta chia thành từng giai đoạn nhỏ nhé.",
+      "transliteration": "Chung ta chia thanh tung GIAI DOAN nho nhe.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I have a status update for you.",
+      "vietnamese": "Tôi có bản cập nhật tiến độ cho bạn.",
+      "transliteration": "toi CÓ bản CẬP nhat TIẾN độ CHO ban",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Can you confirm receipt of this email?",
+      "vietnamese": "Bạn có thể xác nhận đã nhận email này không?",
+      "transliteration": "ban CÓ thể XÁC nhận da NHẬN email nay KHÔNG",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Let me pull the latest numbers.",
+      "vietnamese": "Để tôi lấy số liệu mới nhất.",
+      "transliteration": "để TÔI lấy SỐ LIỆU MỚI nhat",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I need your input before I send.",
+      "vietnamese": "Tôi cần ý kiến của bạn trước khi gửi.",
+      "transliteration": "tôi CẦN ý KIẾN của bạn TRƯỚC khi GỬI",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Could we review this together, quickly?",
+      "vietnamese": "Chúng ta xem lại cùng nhau một chút nhé.",
+      "transliteration": "chúng ta XEM lại CÙNG nhau MỘT chút nhé",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I’m ready to start on the task.",
+      "vietnamese": "Tôi sẵn sàng bắt đầu việc này.",
+      "transliteration": "tôi SẴN sàng BẮT đầu VIỆC nay",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Please mark this as urgent for now.",
+      "vietnamese": "Làm ơn đánh dấu việc này là khẩn cấp tạm thời.",
+      "transliteration": "làm ƠN đÁNH dấu VIỆC nay là KHẨN CẤP tạm THỜI",
+      "category": "Work & Office",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Pause, then decide with clarity.",
+      "vietnamese": "Hãy dừng lại, rồi quyết định trong sáng.",
+      "transliteration": "Hay dung lai, roi QUYET dinh trong sang.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Turn doubt into better questions.",
+      "vietnamese": "Biến nghi ngờ thành câu hỏi tốt hơn.",
+      "transliteration": "Bien nghi ngo thanh cau hoi TOT HON.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Don’t chase answers, chase understanding.",
+      "vietnamese": "Đừng đuổi theo câu trả lời, hãy tìm sự hiểu.",
+      "transliteration": "Dung DUOI theo cau tra loi, hay TIM su hieu.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Wisdom is choosing what lasts.",
+      "vietnamese": "Trí tuệ là chọn điều sẽ còn lâu dài.",
+      "transliteration": "Tri tue la CHON dieu se CON lau dai.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Trust your senses, not your story.",
+      "vietnamese": "Tin vào giác quan, đừng tin vào câu chuyện.",
+      "transliteration": "Tin vao GIAC quan, dung tin vao cau chuyen.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Notice patterns in people, too.",
+      "vietnamese": "Nhìn các kiểu lặp lại của người khác nữa.",
+      "transliteration": "Nhin cac kieu LAP lai cua nguoi khac nua.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Be teachable, even when you’re right.",
+      "vietnamese": "Hãy biết lắng nghe học hỏi, dù bạn đúng.",
+      "transliteration": "Hay biet lang nghe HOC hoi, du ban DUNG.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Unplug from noise, come back to calm.",
+      "vietnamese": "Tắt bớt tiếng ồn, quay về bình tĩnh.",
+      "transliteration": "Tat bot tien on, quay ve binh tinh.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I can be steady in uncertainty.",
+      "vietnamese": "Tôi vẫn có thể vững vàng giữa bất định.",
+      "transliteration": "Toi van co the vung vang giua bat dinh.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Let your shoulders drop, slowly.",
+      "vietnamese": "Thả lỏng vai, chậm thôi.",
+      "transliteration": "Tha long vai, cham thoi.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Speak your truth, calmly, once.",
+      "vietnamese": "Nói thật lòng, thật nhẹ nhàng, một lần.",
+      "transliteration": "Noi that long, that nhe nhang, mot lan.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Choose kindness, even when busy.",
+      "vietnamese": "Chọn sự tử tế, kể cả khi đang bận.",
+      "transliteration": "Chon su tu te, ke ca khi dang ban.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Notice your body, then stop rushing it.",
+      "vietnamese": "Nhìn vào cơ thể, rồi thôi vội vã với nó.",
+      "transliteration": "Nhin vao co the, roi thoi voi va voi no.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "I release blame, I keep learning.",
+      "vietnamese": "Tôi buông lời trách, tôi tiếp tục học hỏi.",
+      "transliteration": "Toi buong loi trach, toi tiep tuc hoc hoi.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "What time does the first metro arrive?",
+      "vietnamese": "Mấy giờ tàu điện ngầm chạy chuyến đầu tiên?",
+      "transliteration": "MAY giơ TAU dien ngam chay CHUYEN dau tien?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Is the station entrance wheelchair friendly?",
+      "vietnamese": "Lối vào nhà ga có cho xe lăn không?",
+      "transliteration": "LOI VAO NHA GA co CHO xe lan khong?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Does this train go to the airport?",
+      "vietnamese": "Tàu này có đi sân bay không?",
+      "transliteration": "TAU nay CO di SAN bay khong?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Can I pay at the platform?",
+      "vietnamese": "Tôi có thể mua vé ngay tại sân ga không?",
+      "transliteration": "TOI co THE mua VE NGAY tai SAN GA khong?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Which side has the correct exit?",
+      "vietnamese": "Bên nào có lối ra đúng vậy?",
+      "transliteration": "BEN nao CO LOI RA dung vay?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Are there bike racks at the stop?",
+      "vietnamese": "Có chỗ để xe đạp ở chỗ dừng này không?",
+      "transliteration": "CO cho DE xe dap o cho DUNG nay khong?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Do I need to show my ticket?",
+      "vietnamese": "Họ có kiểm tra vé khi vào không?",
+      "transliteration": "HO CO KIEM tra VE khi VAO khong?",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Say sorry, mean it, move on.",
+      "vietnamese": "Nói xin lỗi thật lòng, rồi mình đi tiếp nhé.",
+      "transliteration": "noi XIN loi THAT long, roi MINH di TIEP nhe",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Leave a good note for the next person.",
+      "vietnamese": "Để lại một lời nhắn tử tế cho người sau.",
+      "transliteration": "de LAI mot LOI NHAN TU te cho NGUOI SAU",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Apologize to staff if you’re late.",
+      "vietnamese": "Nếu muộn, hãy xin lỗi nhân viên một cách lịch sự.",
+      "transliteration": "neu MUON, hay XIN loi NHAN VIEN mot cach LICH SU",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Return your cart, help the store stay tidy.",
+      "vietnamese": "Trả xe đẩy về chỗ cũ, giúp cửa hàng sạch sẽ hơn.",
+      "transliteration": "tra XE day ve CHO cu, giup cua HANG sach se HON",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Share credit, not just the spotlight.",
+      "vietnamese": "Chia sẻ công lao, đừng để ai đó bị lùi lại.",
+      "transliteration": "chia SE cong LAO, dung de ai do bi lui lai",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Ask before you touch their things.",
+      "vietnamese": "Hỏi trước khi chạm vào đồ của họ nhé.",
+      "transliteration": "hoi TRUOC khi CHAM vao DO cua ho nhe",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "Compliment a small detail, not perfection.",
+      "vietnamese": "Khen một chi tiết nhỏ, đừng đòi hỏi hoàn hảo.",
+      "transliteration": "khen mot chi TIET nho, dung doi HOI HOAN hao",
+      "category": "Kindness",
+      "generated_at": "2026-12-11T10:45:42.342087"
     }
   ],
-  "last_updated": "2026-12-10T09:09:34.461035"
+  "last_updated": "2026-12-11T10:45:42.342087"
 }
