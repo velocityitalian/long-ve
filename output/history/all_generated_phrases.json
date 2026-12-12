@@ -61431,7 +61431,399 @@
       "transliteration": "khen mot chi TIET nho, dung doi HOI HOAN hao",
       "category": "Kindness",
       "generated_at": "2026-12-11T10:45:42.342087"
+    },
+    {
+      "english": "That went hard, for real.",
+      "vietnamese": "Cái đó chơi lớn thật đấy.",
+      "transliteration": "Cái đó CHƠI LỚN thật đấy.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’m starving, like seriously hungry.",
+      "vietnamese": "Tao đói muốn xỉu luôn rồi.",
+      "transliteration": "Tao ĐÓI muốn XỈU luôn rồi.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Wait, what did you just say?",
+      "vietnamese": "Khoan, mày vừa nói gì vậy?",
+      "transliteration": "KHOAN, mày VỪA nói gì vậy?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "That excuse is so weak.",
+      "vietnamese": "Cái lý do đó nhạt nhẽo quá.",
+      "transliteration": "Cái LÝ DO đó NHẠT NHẼO quá.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I totally feel you right now.",
+      "vietnamese": "Tao hiểu cảm giác của mày mà.",
+      "transliteration": "Tao HIỂU cảm giác của mày mà.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Stop messing with me, dude.",
+      "vietnamese": "Đừng đùa dai nữa, nghe.",
+      "transliteration": "ĐỪNG đùa DAI nữa, nghe.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’m gonna head out now.",
+      "vietnamese": "Tao đi trước nha, lát gặp lại.",
+      "transliteration": "Tao ĐI trước nha, lát GẶP lại.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "What are you craving lately, hmm?",
+      "vietnamese": "Dạo này em muốn ăn món gì đó, anh?",
+      "transliteration": "Dao này em muốn ăn món gì đó, anh?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Let’s do something spontaneous, tonight.",
+      "vietnamese": "Hay mình đi làm điều bất ngờ tối nay nhé?",
+      "transliteration": "Hay mình đi làm điều bất ngờ tối nay nhé?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I want to know your weekends.",
+      "vietnamese": "Anh muốn biết cuối tuần em thường làm gì.",
+      "transliteration": "Anh muốn biết cuối tuần em thường làm gì.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Come over, I’ll make you tea.",
+      "vietnamese": "Qua đây đi, anh pha trà cho em.",
+      "transliteration": "Qua đây đi, anh pha trà cho em.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’m impressed by how you handle stress.",
+      "vietnamese": "Anh thật sự ấn tượng cách em vượt qua căng thẳng.",
+      "transliteration": "Anh thật sự ấn tượng cách em vượt qua căng thẳng.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’d love a slow dance with you.",
+      "vietnamese": "Anh muốn được chậm chậm nhảy với em thôi.",
+      "transliteration": "Anh muốn được chậm chậm nhảy với em thôi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Tell me the best thing today.",
+      "vietnamese": "Kể anh nghe điều tốt nhất hôm nay của em đi.",
+      "transliteration": "Kể anh nghe điều tốt nhất hôm nay của em đi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "My purpose is to say what I mean",
+      "vietnamese": "Mục đích của tôi là nói điều tôi muốn nói",
+      "transliteration": "MỤC ĐÍCH CỦA TÔI LÀ NÓI ĐIỀU TÔI MUỐN NÓI",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I want to start with a clear reason",
+      "vietnamese": "Tôi muốn mở đầu bằng một lý do rõ ràng",
+      "transliteration": "TÔI MUỐN MỞ ĐẦU BẰNG MỘT LÝ DO RÕ RÀNG",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’m here to ask, not to argue",
+      "vietnamese": "Tôi đến đây để hỏi, không phải để cãi",
+      "transliteration": "TÔI ĐẾN ĐÂY ĐỂ HỎI, không phải để CÃI",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I speak to make things easier",
+      "vietnamese": "Tôi nói để mọi việc dễ hơn",
+      "transliteration": "TÔI NÓI ĐỂ MỌI VIỆC DỄ HƠN",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I just need a yes or no",
+      "vietnamese": "Tôi chỉ cần một câu trả lời có hay không",
+      "transliteration": "TÔI CHỈ CẦN MỘT CÂU TRẢ LỜI CÓ HAY KHÔNG",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "My aim is to explain my schedule",
+      "vietnamese": "Mục tiêu của tôi là giải thích lịch của tôi",
+      "transliteration": "MỤC TIÊU CỦA TÔI LÀ GIẢI THÍCH LỊCH CỦA TÔI",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I want to clarify the next step",
+      "vietnamese": "Tôi muốn làm rõ bước tiếp theo",
+      "transliteration": "TÔI MUỐN LÀM RÕ BƯỚC TIẾP THEO",
+      "category": "Purpose",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I keep going, even with shaky words",
+      "vietnamese": "Mình cứ tiếp tục, dù lời hơi run",
+      "transliteration": "Mình cứ tiẾp tục, dù lời hơi run",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Every day I build momentum quietly",
+      "vietnamese": "Mỗi ngày mình xây động lực một cách lặng lẽ",
+      "transliteration": "Mỗi ngày mình xây đỘng lực một cách lặng lẽ",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I can learn while I’m making mistakes",
+      "vietnamese": "Mình học được ngay cả khi mình mắc lỗi",
+      "transliteration": "Mình học được ngay cả khi mình mẮc lỗi",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I don’t wait for motivation, I act",
+      "vietnamese": "Mình không chờ động lực, mình hành động",
+      "transliteration": "Mình không chờ đỘng lực, mình hÀnh động",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I speak up, then refine later",
+      "vietnamese": "Mình nói trước, rồi chỉnh sau",
+      "transliteration": "Mình nÓi trước, rồi chỈnh sau",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "One short conversation beats a long plan",
+      "vietnamese": "Một cuộc trò chuyện ngắn hơn cả một kế hoạch dài",
+      "transliteration": "Một cuỘc trÒ chuyện ngắn hơn cả một kế hoạch dài",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I practice with real situations, not boredom",
+      "vietnamese": "Mình luyện theo tình huống thật, không phải sự chán nản",
+      "transliteration": "Mình luyỆn theo tÌnh huống thật, không phải sự chán nẢn",
+      "category": "Motivation",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Thank you for guiding me gently.",
+      "vietnamese": "Cảm ơn bạn đã dẫn dắt mình thật nhẹ nhàng.",
+      "transliteration": "Cam ON ban da dan dat minh that nhe Nhang",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I needed that boost, so thanks.",
+      "vietnamese": "Mình thật sự cần cú hích đó, cảm ơn bạn.",
+      "transliteration": "Minh that su can cu kich do, cam ON ban",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "You remembered the little details for me.",
+      "vietnamese": "Bạn nhớ cả những chi tiết nhỏ giúp mình.",
+      "transliteration": "Ban nho ca nhung chi Tiet nho giup minh",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’m grateful you stayed patient with me.",
+      "vietnamese": "Mình biết ơn vì bạn đã kiên nhẫn với mình.",
+      "transliteration": "Mình biet ON vi ban da kien nhan voi minh",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Thank you for checking my perspective.",
+      "vietnamese": "Cảm ơn bạn đã giúp mình nhìn lại vấn đề từ nhiều góc độ.",
+      "transliteration": "Cam ON ban da giup minh nhin lai van de tu nhieu goc do",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Your support saved me from confusion.",
+      "vietnamese": "Sự giúp đỡ của bạn đã cứu mình khỏi sự rối rắm.",
+      "transliteration": "Su giup do cua ban da cuu minh khoi su roi ram",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I really appreciate your honest reassurance.",
+      "vietnamese": "Mình trân trọng lời trấn an chân thành của bạn.",
+      "transliteration": "Mình tran TRONG loi tran an chan thanh cua ban",
+      "category": "Gratitude",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I see your point, but still no.",
+      "vietnamese": "Mình hiểu ý bạn, nhưng vẫn không.",
+      "transliteration": "Minh hiểu ý bạn, nhưng vẫn không.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Maybe, but I’m not fully convinced.",
+      "vietnamese": "Có thể đúng, nhưng mình chưa thật sự tin.",
+      "transliteration": "Có thể đúng, nhưng mình chưa thật sự tin.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "That sounds reasonable, let’s try it.",
+      "vietnamese": "Nghe hợp lý đấy, mình thử nhé.",
+      "transliteration": "Nghe hợp lý đó, mình thử nhé.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I don’t think that’s the best move.",
+      "vietnamese": "Mình không nghĩ đó là nước đi hay nhất.",
+      "transliteration": "Mình không nghĩ đó là nước đi hay nhất.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’m with you on this one.",
+      "vietnamese": "Mình đồng ý với bạn vụ này.",
+      "transliteration": "Mình đồng ý với bạn vụ này.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’m okay with it, no problem.",
+      "vietnamese": "Mình thấy ổn thôi, không sao đâu.",
+      "transliteration": "Mình thấy ổn thôi, không sao đâu.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I agree, and I’ll back that.",
+      "vietnamese": "Mình đồng ý, mình ủng hộ luôn.",
+      "transliteration": "Mình đồng ý, mình ủng hộ luôn.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Where do we check in?",
+      "vietnamese": "Chúng tôi đăng ký ở đâu vậy?",
+      "transliteration": "CHÚNG tôi ĐĂNG KÝ ở ĐÂU vâY?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Can I taste this dish?",
+      "vietnamese": "Cho tôi nếm thử món này được không?",
+      "transliteration": "CHO tôi NẾM THỬ món này ĐƯỢC không?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Is there a kids zone here?",
+      "vietnamese": "Ở đây có khu vui chơi cho trẻ em không?",
+      "transliteration": "Ở đây có KHU VUI CHƠI cho TRẺ EM không?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’ll bring the dessert next.",
+      "vietnamese": "Tôi sẽ mang theo món tráng miệng sau nhé.",
+      "transliteration": "TÔI sẽ MANG theo món TRÁNG MIỆNG sau nhé.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Do they sell drinks on-site?",
+      "vietnamese": "Có bán nước uống bên trong không?",
+      "transliteration": "có BÁN NƯỚC UỐNG BÊN TRONG không?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Let’s join the dance circle.",
+      "vietnamese": "Mình tham gia vòng nhảy nhé.",
+      "transliteration": "MÌNH tham GIA VÒNG nhảy nhé.",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Where can we buy tickets for games?",
+      "vietnamese": "Mua vé trò chơi ở chỗ nào vậy?",
+      "transliteration": "MUA vé TRÒ CHƠI ở CHỖ nào vâY?",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I want to grow old with you.",
+      "vietnamese": "Anh muốn cùng em già đi với nhau.",
+      "transliteration": "Anh MUỐN cùng em GIÀ đi với nhau.",
+      "category": "Love",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Your love makes my heart steady.",
+      "vietnamese": "Tình yêu của em làm tim anh vững vàng.",
+      "transliteration": "TÌNH yêu của em làm TIM anh vững VÀNG.",
+      "category": "Love",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Let me say I appreciate you.",
+      "vietnamese": "Em cho anh nói lời cảm ơn vì em.",
+      "transliteration": "Em cho anh NÓI lời CẢM ơn VÌ em.",
+      "category": "Love",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I trust you, and it shows.",
+      "vietnamese": "Anh tin em, và anh thể hiện điều đó.",
+      "transliteration": "Anh TIN em, và anh THỂ hiện điều đó.",
+      "category": "Love",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Can I kiss you, just because?",
+      "vietnamese": "Anh hôn em một cái nhé, chỉ vì anh nhớ.",
+      "transliteration": "Anh HÔN em một cái NHÉ, chỉ vì anh NHỚ.",
+      "category": "Love",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "Tell me what you need today.",
+      "vietnamese": "Em cần gì hôm nay, nói anh nghe nhé.",
+      "transliteration": "Em CẦN gì HÔM nay, nói anh NGHE nhé.",
+      "category": "Love",
+      "generated_at": "2026-12-12T10:52:36.733813"
+    },
+    {
+      "english": "I’m here, even in the silence.",
+      "vietnamese": "Anh vẫn ở đây, kể cả khi mình im lặng.",
+      "transliteration": "Anh VẪN ở đây, kể cả khi mình IM lặng.",
+      "category": "Love",
+      "generated_at": "2026-12-12T10:52:36.733813"
     }
   ],
-  "last_updated": "2026-12-11T10:45:42.342087"
+  "last_updated": "2026-12-12T10:52:36.733813"
 }
