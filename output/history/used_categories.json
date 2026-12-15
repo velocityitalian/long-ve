@@ -1127,7 +1127,39 @@
     {
       "category": "Asking for Directions",
       "date": "2026-12-14"
+    },
+    {
+      "category": "Patience",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Hope",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Creativity",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-15"
+    },
+    {
+      "category": "Banking & Money",
+      "date": "2026-12-15"
     }
   ],
-  "last_updated": "2026-12-14T09:18:10.970871"
+  "last_updated": "2026-12-15T15:13:59.454078"
 }
