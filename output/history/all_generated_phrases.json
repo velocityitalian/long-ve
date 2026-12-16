@@ -62999,7 +62999,399 @@
       "transliteration": "Toi vua NHAN the, lam sao de KICH HOAT?",
       "category": "Banking & Money",
       "generated_at": "2026-12-15T15:13:59.403516"
+    },
+    {
+      "english": "Is it on clearance today, by chance?",
+      "vietnamese": "Nó có đang giảm giá mạnh hôm nay không, anh?",
+      "transliteration": "No co dang gi?m gia manh hom nay khong, anh?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "What promotions apply if I buy now?",
+      "vietnamese": "Khuyến mãi nào áp dụng khi tôi mua ngay?",
+      "transliteration": "Khuy?n mai nao ap dung khi toi mua ngay?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Can I get a better discount?",
+      "vietnamese": "Mình có thể xin thêm giảm giá được không?",
+      "transliteration": "Minh co the xin them giam gia duoc khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Do you offer installment payments?",
+      "vietnamese": "Cửa hàng có cho trả góp không?",
+      "transliteration": "Cua hang co cho tra gop khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Is there a price for bulk orders?",
+      "vietnamese": "Số lượng nhiều thì giá có ưu đãi không?",
+      "transliteration": "So luong nhieu thi gia co uu dai khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Do you include free gift wrapping?",
+      "vietnamese": "Mình có được gói quà miễn phí không?",
+      "transliteration": "Minh co duoc goi qua mien phi khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Are there any coupons I can use?",
+      "vietnamese": "Có mã giảm giá nào tôi dùng được không?",
+      "transliteration": "Co ma giam gia nao toi dung duoc khong?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I’m sorry, I was thinking of myself.",
+      "vietnamese": "Xin lỗi, tôi đã chỉ nghĩ cho mình.",
+      "transliteration": "Xin lôi, tôi ĐÃ chỉ nghĩ cho mình",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Please forgive me for my silence.",
+      "vietnamese": "Làm ơn tha thứ cho sự im lặng của tôi.",
+      "transliteration": "Làm ơn tha THỨ cho sự im LẶNG của tôi",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I hear your pain, I truly regret it.",
+      "vietnamese": "Tôi hiểu nỗi đau của bạn, tôi thật lòng hối hận.",
+      "transliteration": "Tôi HIỂU nỗi đau của bạn, tôi THẬT lòng hối HẬN",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "You don’t have to carry this.",
+      "vietnamese": "Bạn không cần phải gánh chuyện này mãi.",
+      "transliteration": "Bạn không cần phải GÁNH chuyện này MÃI",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I was defensive, I’m sorry.",
+      "vietnamese": "Tôi phản ứng phòng vệ, xin lỗi nhé.",
+      "transliteration": "Tôi phản ỨNG PHÒNG vệ, xin LỖI nhé",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I shouldn’t have spoken so harshly.",
+      "vietnamese": "Tôi không nên nói nặng lời như vậy.",
+      "transliteration": "Tôi không nên NÓI nặng LỜI như vậy",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I made you feel unsafe, I’m sorry.",
+      "vietnamese": "Tôi làm bạn thấy không an toàn, xin lỗi.",
+      "transliteration": "Tôi làm bạn thấy không an TOÀN, xin LỖI",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I’m proud you’re in my life.",
+      "vietnamese": "Anh, em hãnh diện vì có bạn trong đời.",
+      "transliteration": "Anh, em HANH DIEN vi CO ban trong doi.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "We laugh, then reset together.",
+      "vietnamese": "Mình cười đã, rồi mình làm lại từ đầu.",
+      "transliteration": "Mình CUỜI đã, rồi MÌnh làm lại TỪ đầu.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Call me, even for five minutes.",
+      "vietnamese": "Cứ gọi mình, dù chỉ năm phút thôi.",
+      "transliteration": "CỨ gọi mình, dũ CHỈ NĂM PHÚT thôi.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I’ll show up, no matter what.",
+      "vietnamese": "Tớ sẽ đến với bạn, bất kể chuyện gì.",
+      "transliteration": "Tơ sẽ ĐẾN với bạn, bất KỂ CHUYỆN gì.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Let’s be real, no pretending.",
+      "vietnamese": "Mình nói thật với nhau, đừng giả vờ.",
+      "transliteration": "Mình noi THẠT với nhau, ĐỪNG giã VỜ.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I’ll remember your favorite things.",
+      "vietnamese": "Mình nhớ những thứ bạn thích lắm.",
+      "transliteration": "Mình NHỠ những THỨ bạn THÍCH lắm.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I’ll tell you when you’re wrong.",
+      "vietnamese": "Khi bạn sai, mình sẽ nói thẳng cho bạn biết.",
+      "transliteration": "KHI bạn SAI, mình sẽ NÓI THẲNG cho bạn BÍẾT.",
+      "category": "Friendship",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I need a medication price check.",
+      "vietnamese": "Tôi cần kiểm tra giá thuốc giúp tôi.",
+      "transliteration": "Toi CẦN KIỂM TRA GIÁ thuốc giu tôi.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Can you guide me to the pharmacy?",
+      "vietnamese": "Bạn chỉ giúp tôi đường đến nhà thuốc được không?",
+      "transliteration": "Bạn CHỈ GIÚP tôi ĐƯỜNG đến nhà thuốc được không?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "My prescription is running out.",
+      "vietnamese": "Đơn của tôi sắp hết hạn rồi.",
+      "transliteration": "ĐƠN của tôi SẮP hết hạn rồi.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I want to know possible side effects.",
+      "vietnamese": "Cho tôi hỏi tác dụng phụ có thể xảy ra.",
+      "transliteration": "Cho tôi HỎI tác dụng PHỤ có thể XẢY ra.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Is this the right dosage for adults?",
+      "vietnamese": "Liều dùng này có đúng cho người lớn không?",
+      "transliteration": "LIỀU dùng này có đúng cho NGƯỜI LỚN không?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Can you measure my oxygen level?",
+      "vietnamese": "Cho tôi kiểm tra độ bão hòa oxy được không?",
+      "transliteration": "Cho tôi KIỂM TRA độ bão HÒA OXY được không?",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I have a pharmacy seal from my doctor.",
+      "vietnamese": "Tôi có tem niêm phong thuốc từ bác sĩ.",
+      "transliteration": "Toi có TEM NIÊM PHONG thuốc từ bác sĩ.",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Hi, it’s Anna, are you there?",
+      "vietnamese": "Chào, tôi là Anna đây, bạn nghe không?",
+      "transliteration": "Chào, tôi là ANNA đây, bạn NGHE không?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Could you send that file by text?",
+      "vietnamese": "Bạn gửi giúp tôi tệp đó qua tin nhắn được không?",
+      "transliteration": "Bạn GIỮP giúp tôi TỆP đó qua TIN nhắn được không?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Please confirm you received this.",
+      "vietnamese": "Bạn xác nhận giúp tôi là bạn đã nhận được nhé.",
+      "transliteration": "Bạn XÁC NHẬN giúp tôi là bạn đã NHẬN được nhé.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Call me when you’re free.",
+      "vietnamese": "Khi rảnh, bạn gọi lại cho tôi nhé.",
+      "transliteration": "KHI rảnh, bạn GỌI lại cho tôi nhé.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Sorry, I’m in a tunnel call.",
+      "vietnamese": "Xin lỗi, tôi đang nghe máy trong cuộc gọi rồi.",
+      "transliteration": "Xin lỗi, tôi ĐANG nghe máy trong CUỘC gọi rồi.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Are you free to talk tomorrow?",
+      "vietnamese": "Ngày mai bạn có rảnh để nói chuyện không?",
+      "transliteration": "Ngày MAI bạn có RẢNH để NÓI chuyện không?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I’m outside, where should I wait?",
+      "vietnamese": "Tôi đang ở ngoài rồi, tôi đứng chỗ nào đây?",
+      "transliteration": "Tôi ĐANG ở NGOÀI rồi, tôi ĐỨNG chỗ nào đây?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Hi, can I reserve by phone?",
+      "vietnamese": "Chào anh",
+      "transliteration": "Chao anh/chị, toi dat phong duoc qua dien thoai khong a?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Is there a pool for guests?",
+      "vietnamese": "Khách sạn có hồ bơi cho khách không?",
+      "transliteration": "Khach san co ho boi cho khach khong?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Can I book a connecting room?",
+      "vietnamese": "Cho tôi hỏi có phòng thông nhau không ạ?",
+      "transliteration": "Cho toi hoi co phong thong nhau khong a?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Do rooms have hot water?",
+      "vietnamese": "Phòng có nước nóng thường xuyên không?",
+      "transliteration": "Phong co nuoc nong thuong xuyen khong?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Is there a gym on site?",
+      "vietnamese": "Khách sạn có phòng gym không ạ?",
+      "transliteration": "Khach san co phong gym khong a?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "What’s the deposit for booking?",
+      "vietnamese": "Mình đặt cọc khi đặt phòng là bao nhiêu ạ?",
+      "transliteration": "Minh dat coc khi dat phong la bao nhieu a?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Can I pay with card here?",
+      "vietnamese": "Ở đây có chấp nhận thanh toán bằng thẻ không?",
+      "transliteration": "O day co chap nhan thanh toan bang the khong?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "You’re getting closer every week",
+      "vietnamese": "Bạn đang tiến gần hơn mỗi tuần",
+      "transliteration": "Ban đang TIẾN gần hơn mỗi TUẦN",
+      "category": "Success",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Practice beats perfection, every time",
+      "vietnamese": "Luyện tập hơn cầu toàn, lúc nào cũng vậy",
+      "transliteration": "LUYỆN tập hơn cầu TOÀN, lúc nào cũng VẬY",
+      "category": "Success",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Make one call, then learn",
+      "vietnamese": "Cứ thử gọi một cuộc, rồi rút kinh nghiệm",
+      "transliteration": "Cứ THỬ gọi một CUỘC, rồi RÚT kinh NGHIỆM",
+      "category": "Success",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Momentum is built by showing up",
+      "vietnamese": "Đà tiến đến từ việc bạn cứ xuất hiện",
+      "transliteration": "ĐÀ tiến đến từ việc bạn cứ XUẤT hiện",
+      "category": "Success",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Talk first, correct later",
+      "vietnamese": "Nói trước, sửa sau",
+      "transliteration": "NÓI trước, SỬA sau",
+      "category": "Success",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "You found your Vietnamese rhythm",
+      "vietnamese": "Bạn đã bắt được nhịp tiếng Việt",
+      "transliteration": "Bạn đã BẮT được NHỊP tiếng VIỆT",
+      "category": "Success",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Today, go for clarity",
+      "vietnamese": "Hôm nay, hãy ưu tiên sự rõ ràng",
+      "transliteration": "HÔM nay, hãy ƯU TIÊN sự RÕ ràng",
+      "category": "Success",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Today, choose progress over panic.",
+      "vietnamese": "Hôm nay, hãy chọn tiến bộ thay vì hoảng loạn.",
+      "transliteration": "HÔM nay, hãy CHỌN tiến bộ THAY vì hoảng LOẠN.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Name one good thing right now.",
+      "vietnamese": "Hãy gọi tên một điều tốt đẹp ngay bây giờ.",
+      "transliteration": "Hãy GỌI tên một điều TỐT đẹp NGAY bây GIỜ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I forgive myself, then I move.",
+      "vietnamese": "Tôi tha thứ cho mình, rồi tôi bước tiếp.",
+      "transliteration": "TÔI THA thứ cho MÌNH, rồi tôi BƯỚC TIẾP.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Let today be lighter than yesterday.",
+      "vietnamese": "Hãy để hôm nay nhẹ nhàng hơn hôm qua.",
+      "transliteration": "Hãy để HÔM nay NHẸ nhàng hơn HÔM qua.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Ask, what’s the next kind step?",
+      "vietnamese": "Hỏi xem bước tử tế tiếp theo là gì.",
+      "transliteration": "HỎI xem BƯỚC TỬ TẾ TIẾP theo là GÌ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "I can handle this moment.",
+      "vietnamese": "Tôi có thể vượt qua khoảnh khắc này.",
+      "transliteration": "TÔI có THỂ VƯỢT qua KHOẢNH khắc này.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T09:25:18.340013"
+    },
+    {
+      "english": "Keep your promises, even to small you.",
+      "vietnamese": "Giữ lời hứa với chính mình, dù là điều nhỏ.",
+      "transliteration": "GIỮ lời HỨA với CHÍNH mình, DÙ là điều NHỎ.",
+      "category": "Positive Life",
+      "generated_at": "2026-12-16T09:25:18.340013"
     }
   ],
-  "last_updated": "2026-12-15T15:13:59.403516"
+  "last_updated": "2026-12-16T09:25:18.340013"
 }
