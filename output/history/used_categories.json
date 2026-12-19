@@ -1287,7 +1287,39 @@
     {
       "category": "Coffee Shop & Bakery",
       "date": "2026-12-18"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Perseverance",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Hobbies & Free Time",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Joy",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Growth",
+      "date": "2026-12-19"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-19"
     }
   ],
-  "last_updated": "2026-12-18T22:53:02.939319"
+  "last_updated": "2026-12-19T00:02:11.389592"
 }
