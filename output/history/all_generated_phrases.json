@@ -65743,7 +65743,399 @@
       "transliteration": "Xin lỗi, tôi đã LƯU nhầm số của bạn rồi.",
       "category": "Phone Calls & Messages",
       "generated_at": "2026-12-21T00:04:06.162273"
+    },
+    {
+      "english": "I take it back, I’m sorry.",
+      "vietnamese": "Tôi rút lại lời đó, tôi xin lỗi.",
+      "transliteration": "Tôi rút LẠI lời đó, tôi xin LỖI.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "You matter, I hurt you, sorry.",
+      "vietnamese": "Bạn quan trọng, tôi làm bạn đau, xin lỗi.",
+      "transliteration": "Bạn QUAN TRỌNG, tôi làm bạn ĐAU, xin LỖI.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I shouldn’t have blamed you.",
+      "vietnamese": "Tôi không nên đổ lỗi cho bạn.",
+      "transliteration": "Tôi không NÊN đổ LỖI cho bạn.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I apologize for the way I reacted.",
+      "vietnamese": "Tôi xin lỗi vì cách tôi phản ứng.",
+      "transliteration": "Tôi xin LỖI vì cách tôi PHẢN ỨNG.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Let me make it up to you.",
+      "vietnamese": "Cho tôi cơ hội bù đắp cho bạn.",
+      "transliteration": "Cho tôi CƠ HỘI bù ĐẮP cho bạn.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Please forgive my selfish moment.",
+      "vietnamese": "Bạn tha thứ cho tôi, khoảnh khắc ích kỷ đó.",
+      "transliteration": "Bạn THA THỨ cho tôi, khoảnh KHẮC ích KỶ đó.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I hear you, I’ll do better.",
+      "vietnamese": "Tôi nghe bạn rồi, tôi sẽ làm tốt hơn.",
+      "transliteration": "Tôi NGHE bạn rồi, tôi sẽ LÀM tốt hơn.",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "You’re not behind, you’re building.",
+      "vietnamese": "Bạn không bị trễ, bạn đang xây dựng.",
+      "transliteration": "BẠn không bị trễ, bẠn đang xÂy dỰng.",
+      "category": "Success",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Small wins today, real confidence tomorrow.",
+      "vietnamese": "Hôm nay thắng nhỏ, mai tự tin thật.",
+      "transliteration": "HÔm nay thẮng nhỎ, mai tỰ tin thẬt.",
+      "category": "Success",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Celebrate effort, not just perfect results.",
+      "vietnamese": "Hãy khen nỗ lực, không chỉ kết quả hoàn hảo.",
+      "transliteration": "Hãy khen NỖ lỰc, không chỉ kẾt quẢ hoàn hẢo.",
+      "category": "Success",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "You learn fastest by doing, not watching.",
+      "vietnamese": "Bạn học nhanh nhất khi làm, không phải chỉ xem.",
+      "transliteration": "BẠn hỌc nhanh nhẤt khi làm, không phải chỉ xEM.",
+      "category": "Success",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Ask one question, then try again.",
+      "vietnamese": "Cứ hỏi một câu, rồi làm lại.",
+      "transliteration": "CỨ hỎi mỘt cÂu, rỒi lÀm lẠi.",
+      "category": "Success",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Say it out loud, let it stick.",
+      "vietnamese": "Nói thành tiếng đi, để nó bám vào.",
+      "transliteration": "Nói thÀnh tiẾng đi, đỂ nó bÁm vÀo.",
+      "category": "Success",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Keep your pace, focus on meaning.",
+      "vietnamese": "Giữ nhịp của mình, tập trung vào ý.",
+      "transliteration": "GiỮ nhỊp cỦa mÌnh, tẬp trung vào Ý.",
+      "category": "Success",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I trust my pace, keep moving",
+      "vietnamese": "Tôi tin vào nhịp của mình, cứ bước tiếp.",
+      "transliteration": "Toi tin vao nhip cua minh, cu buoc tiep.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Soft heart, firm resolve",
+      "vietnamese": "Tấm lòng mềm mại, quyết tâm vững vàng.",
+      "transliteration": "Tam long mem mai, quyet tam vung vang.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I recover fast, I try again",
+      "vietnamese": "Tôi hồi phục nhanh, tôi lại thử tiếp.",
+      "transliteration": "Toi hoi phuc nhanh, toi lai thu tiep.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Choose actions that calm me",
+      "vietnamese": "Chọn việc làm khiến tôi bình tĩnh lại.",
+      "transliteration": "Chon viec lam khien toi binh tinh lai.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I speak up, then breathe",
+      "vietnamese": "Tôi lên tiếng, rồi thở chậm lại.",
+      "transliteration": "Toi len tieng, roi thở cham lai.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "One task at a time, done",
+      "vietnamese": "Một việc một lúc, làm xong rồi thôi.",
+      "transliteration": "Mot viec mot luc, lam xong roi thoi.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I set the tone, not the drama",
+      "vietnamese": "Tôi tạo không khí, không để drama kéo đi.",
+      "transliteration": "Toi tao khong khi, khong de drama keo di.",
+      "category": "Strength",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Hi, I’m Minh, pleased to meet you.",
+      "vietnamese": "Chào bạn, mình là Minh, rất vui được gặp bạn.",
+      "transliteration": "Chao bạn, mình là Minh, rất vui được gặp bạn.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Welcome! Have you been here before?",
+      "vietnamese": "Chào mừng bạn! Bạn đã từng đến đây chưa?",
+      "transliteration": "Chao mừng bạn! Bạn đã từng đến đây chưa?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Are you comfortable here, and with the noise?",
+      "vietnamese": "Bạn ổn chứ, và có cần yên tĩnh hơn không?",
+      "transliteration": "Bạn ổn chứ, và có cần yên tĩnh hơn không?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Let me help you get settled.",
+      "vietnamese": "Mình giúp bạn ổn định chỗ ngồi nhé.",
+      "transliteration": "Mình giúp bạn ổn định chỗ ngồi nhé.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "How was your commute this morning?",
+      "vietnamese": "Buổi sáng nay bạn đi đường có dễ không?",
+      "transliteration": "Buổi sáng nay bạn đi đường có dễ không?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I saw your message, thank you.",
+      "vietnamese": "Mình nhận được tin nhắn của bạn rồi, cảm ơn nhé.",
+      "transliteration": "Mình nhận được tin nhắn của bạn rồi, cảm ơn nhé.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Thanks for stopping by today.",
+      "vietnamese": "Cảm ơn bạn đã ghé qua hôm nay.",
+      "transliteration": "Cảm ơn bạn đã ghé qua hôm nay.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Can we move this to Friday?",
+      "vietnamese": "Chúng ta có thể dời sang thứ Sáu không?",
+      "transliteration": "Chúng ta có thể dời SANG thứ Sáu không?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Please send the meeting link.",
+      "vietnamese": "Nhờ bạn gửi đường link cuộc họp giúp mình.",
+      "transliteration": "Nhờ bạn GỬI đường link cuộc họp GIÚP mình",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I need to check the file permissions.",
+      "vietnamese": "Mình cần kiểm tra quyền truy cập của file.",
+      "transliteration": "Mình cần KIỂM tra QUYỀN truy cập của file",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Can you add me to the chain?",
+      "vietnamese": "Bạn thêm tôi vào chuỗi email nhé.",
+      "transliteration": "Bạn thêm TÔI vào chuỗi email NHÉ",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Let’s set a quick standup.",
+      "vietnamese": "Mình đề xuất đặt lịch họp standup nhanh nhé.",
+      "transliteration": "Mình ĐỀ xuất đặt lịch HỌP standup nhanh NHÉ",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I’ll prepare the draft slides.",
+      "vietnamese": "Mình sẽ chuẩn bị bản thảo slide.",
+      "transliteration": "Mình sẽ CHUẨN bị bản THẢO slide",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Do we need approval for this?",
+      "vietnamese": "Việc này có cần phê duyệt không?",
+      "transliteration": "Việc này có CẦN phê DUYỆT không?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I can do the scary part first.",
+      "vietnamese": "Tôi có thể làm phần đáng sợ trước tiên,",
+      "transliteration": "Toi CO the lam PHAN dang SO truoc TIEN,",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I take my time, and move.",
+      "vietnamese": "Tôi cho mình thời gian, rồi vẫn tiến lên,",
+      "transliteration": "Toi CHO minh THOI gian, roi VAN tien LEN,",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I’m allowed to begin messy.",
+      "vietnamese": "Tôi được phép bắt đầu với sự lộn xộn,",
+      "transliteration": "Toi DUOC phep BAT dau voi su lon XON,",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "My doubts don’t get to steer.",
+      "vietnamese": "Nghi ngờ của tôi không được lái đường,",
+      "transliteration": "NGHI ngo cua toi KHONG duoc LAI duong,",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I choose calm over being perfect.",
+      "vietnamese": "Tôi chọn sự bình tĩnh hơn là hoàn hảo,",
+      "transliteration": "Toi CHON su binh tinh HON la HOAN hao,",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I speak up before I disappear.",
+      "vietnamese": "Tôi lên tiếng trước khi mình thu lại,",
+      "transliteration": "Toi LEN TIENG truoc khi MINH thu LAI,",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I trust my effort to learn me.",
+      "vietnamese": "Tôi tin nỗ lực của mình sẽ dẫn đường cho tôi học,",
+      "transliteration": "Toi TIN NO luc cua MINH se DAN duong CHO toi HOC,",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I let go of the last thing.",
+      "vietnamese": "Tôi buông chuyện cũ ra rồi.",
+      "transliteration": "TÔI buông chuyện cũ RA rồi.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Shoulders down, breath in, soften again.",
+      "vietnamese": "Hạ vai xuống, hít vào rồi dịu lại.",
+      "transliteration": "HẠ vai xuống, HÍT vào rồi dịU lại.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Right now is enough, really.",
+      "vietnamese": "Giờ này đã đủ rồi.",
+      "transliteration": "GIỜ này đã đủ RỒI.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I pause, then choose my next move.",
+      "vietnamese": "Tôi dừng lại, rồi chọn bước tiếp theo.",
+      "transliteration": "TÔI dừng lại, rồi CHỌN bước TIẾP theo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "My body knows how to settle.",
+      "vietnamese": "Cơ thể tôi biết cách hạ nhịp.",
+      "transliteration": "CƠ thể TÔI biết CÁCH hạ NHỊP.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Kindness first, explanation later.",
+      "vietnamese": "Nói tử tế trước, giải thích sau.",
+      "transliteration": "NÓI tử TẾ trước, GIẢI thích SAU.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "I can be calm and still care.",
+      "vietnamese": "Tôi bình an mà vẫn quan tâm.",
+      "transliteration": "TÔI bình AN mà vẫn QUAN tâm.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Let’s map risks and mitigation",
+      "vietnamese": "Cho mình lập danh sách rủi ro và cách giảm thiểu nhé.",
+      "transliteration": "Cho minh LAP danh sach rui RO va cach Giam thieu nhe.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "What’s the timeline we can live with?",
+      "vietnamese": "Mình chốt giúp timeline thực tế được không?",
+      "transliteration": "Minh CHOT giup timeline THUC TE duoc khong?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Let’s draft a timeline in minutes",
+      "vietnamese": "Mình muốn phác một mốc thời gian theo từng chặng ngắn.",
+      "transliteration": "Minh muon phac mot moc THOI gian theo TUNG chang ngan.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Which tasks are truly urgent?",
+      "vietnamese": "Việc nào mới là việc gấp thật sự, mình thống nhất luôn nhé.",
+      "transliteration": "Viec nao moi la VIEC gap THAT su, minh THONG nhat luon nhe.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Let’s decide the order of handoffs",
+      "vietnamese": "Mình muốn thống nhất thứ tự bàn giao để khỏi lặp việc.",
+      "transliteration": "Minh muon thong nhat THU tu BAN giao de khoi LAP viec.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "What resources do we need today?",
+      "vietnamese": "Chúng ta cần những nguồn lực gì cho buổi này và ngày mai?",
+      "transliteration": "Chung ta CAN nhung NGUON luc gi cho buoi nay va NGAY mai?",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "Let’s pick owners for each deliverable",
+      "vietnamese": "Cho mình chốt người chịu trách nhiệm cho từng đầu ra nhé.",
+      "transliteration": "Cho minh CHOT nguoi CHIU trach nhiem cho TUNG dau ra nhe.",
+      "category": "Making Plans",
+      "generated_at": "2026-12-22T02:30:58.264097"
     }
   ],
-  "last_updated": "2026-12-21T00:04:06.162273"
+  "last_updated": "2026-12-22T02:30:58.264097"
 }
