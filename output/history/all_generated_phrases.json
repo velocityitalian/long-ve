@@ -66135,7 +66135,399 @@
       "transliteration": "Cho minh CHOT nguoi CHIU trach nhiem cho TUNG dau ra nhe.",
       "category": "Making Plans",
       "generated_at": "2026-12-22T02:30:58.264097"
+    },
+    {
+      "english": "How much is a single ride?",
+      "vietnamese": "Giá vé một lượt là bao nhiêu?",
+      "transliteration": "gia VE mot LUOT la BAO nhieu",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Do I need a ticket for transfers?",
+      "vietnamese": "Tôi có cần vé khi chuyển tuyến không?",
+      "transliteration": "toi CO can VE khi chuyen TUYEN khong",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Is there a ticket machine here?",
+      "vietnamese": "Ở đây có máy bán vé không?",
+      "transliteration": "o DAY CO MAY ban VE khong",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "What documents should I show?",
+      "vietnamese": "Tôi cần xuất trình giấy tờ gì?",
+      "transliteration": "toi CAN xuat TRINH giay TO gi",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Are transfers counted on my fare card?",
+      "vietnamese": "Chuyển tuyến có được tính vào thẻ không?",
+      "transliteration": "chuyen TUYEN CO duoc TINH vao the khong",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "How do I recharge my transit card?",
+      "vietnamese": "Nạp tiền thẻ đi lại bằng cách nào?",
+      "transliteration": "nap TIEN the DI LAI bang CACH nao",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Can I get a receipt for my fare?",
+      "vietnamese": "Cho tôi xin hóa đơn hay biên lai được không?",
+      "transliteration": "cho TOi XIN HOA don hay BIEN LAI duoc khong",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "You handled that so thoughtfully.",
+      "vietnamese": "Bạn đã xử lý việc đó thật chu đáo.",
+      "transliteration": "BẠN đã xử LÝ việc đó thật CHU đáo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I’ll wait, take your time.",
+      "vietnamese": "Mình đợi nhé, bạn cứ từ từ.",
+      "transliteration": "MÌNH đợi nhé, BẠN cứ TỪ từ.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "No judgment, just help.",
+      "vietnamese": "Không phán xét, chỉ cần giúp thôi.",
+      "transliteration": "Không PHÁN xét, CHỈ cần GIÚP thôi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "That was hard, I get it.",
+      "vietnamese": "Việc đó khó đấy, mình hiểu mà.",
+      "transliteration": "Việc đó KHÓ đấy, MÌNH hiểu mà.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I’ll share the lighter workload.",
+      "vietnamese": "Mình chia bớt phần việc cho nhẹ nhé.",
+      "transliteration": "MÌNH chia BỚT phần việc cho NHẸ nhé.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Let me make this easier for you.",
+      "vietnamese": "Để mình giúp cho bạn đỡ vất vả nhé.",
+      "transliteration": "ĐỂ mình GIÚP cho BẠN đỡ VẤT vả nhé.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "You matter, even on bad days.",
+      "vietnamese": "Bạn vẫn quan trọng, kể cả khi hôm nay không ổn.",
+      "transliteration": "BẠN vẫn QUAN trọng, KỂ cả khi HÔM nay không ổn.",
+      "category": "Kindness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Call it out kindly, immediately",
+      "vietnamese": "Nói thẳng ra cho đàng hoàng, ngay lập tức",
+      "transliteration": "Nói thẳng RA cho đàng HOÀNG, NGAY lập TỨC",
+      "category": "Courage",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "You can handle the uncomfortable truth",
+      "vietnamese": "Bạn có thể chịu được sự thật khó chịu",
+      "transliteration": "Bạn có THỂ chịu được sự THẬT khó CHỊU",
+      "category": "Courage",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Ask for the deadline clearly",
+      "vietnamese": "Hỏi rõ hạn chót ngay bây giờ, nhé",
+      "transliteration": "Hỏi RÕ HẠN CHÓT ngay BÂY GIỜ, NHÉ",
+      "category": "Courage",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Let silence be your brave choice",
+      "vietnamese": "Chọn im lặng cũng là dũng khí",
+      "transliteration": "CHỌN im LẶNG cũng là dũng KHÍ",
+      "category": "Courage",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Reclaim your time, no guilt",
+      "vietnamese": "Giành lại thời gian của mình, không cần tội lỗi",
+      "transliteration": "Giành LẠI thời GIAN của MÌNH, không cần TỘI lỗi",
+      "category": "Courage",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Do it imperfectly, but do it",
+      "vietnamese": "Làm chưa hoàn hảo, nhưng vẫn làm",
+      "transliteration": "Làm chưa hoàn HẢO, nhưng vẫn LÀM",
+      "category": "Courage",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Set one boundary and keep it",
+      "vietnamese": "Đặt một ranh giới, rồi giữ vững",
+      "transliteration": "ĐẶT một RANH GIỚI, rồi GIỮ vững",
+      "category": "Courage",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I’ll show up, even tired.",
+      "vietnamese": "Mình vẫn đến lớp, dù mệt.",
+      "transliteration": "Mình VẪN đến lớp, dù mệt.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Small wins build big confidence.",
+      "vietnamese": "Mỗi thắng nhỏ làm mình tự tin hơn.",
+      "transliteration": "Mỗi thắng nhỏ làm mình TỰ tin hơn.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I learn by trying, not waiting.",
+      "vietnamese": "Mình học bằng cách thử, không chờ đợi.",
+      "transliteration": "Mình học bằng cách THỬ, không chờ đợi.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Say it now, then adjust later.",
+      "vietnamese": "Cứ nói bây giờ, rồi mình chỉnh sau.",
+      "transliteration": "Cứ nói bây GIỜ, rồi mình CHỈNH sau.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I turn anxiety into short practice.",
+      "vietnamese": "Mình biến lo lắng thành vài phút luyện nhanh.",
+      "transliteration": "Mình BIẾN lo lắng thành vài PHÚT luyện nhanh.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I can pause and breathe.",
+      "vietnamese": "Mình được phép dừng lại, thở một chút.",
+      "transliteration": "Mình ĐƯỢC phép dừng lại, THỞ một chút.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Focus on one sentence, not perfection.",
+      "vietnamese": "Chỉ cần một câu thôi, không cần hoàn hảo.",
+      "transliteration": "Chỉ cần MỘT câu thôi, không cần HOÀN hảo.",
+      "category": "Motivation",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I’m grateful for your honest kindness.",
+      "vietnamese": "Tôi biết ơn sự tử tế thật lòng của bạn.",
+      "transliteration": "Toi biet on su tu te that long cua ban.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Thanks for lifting my mood today.",
+      "vietnamese": "Cảm ơn vì đã làm tôi thấy nhẹ lòng hôm nay.",
+      "transliteration": "Cam Ơn vi da lam toi thay nhe long hom nay.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I appreciate you checking on my work.",
+      "vietnamese": "Tôi cảm ơn vì bạn đã quan tâm đến việc của tôi.",
+      "transliteration": "Toi cam on vi ban da quan tam den viec cua toi.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Thank you for being so reliable.",
+      "vietnamese": "Cảm ơn vì bạn thật sự đáng tin.",
+      "transliteration": "Cam Ơn vi ban that su dang tin.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Your help kept things moving forward.",
+      "vietnamese": "Nhờ bạn mà mọi thứ tiến lên được.",
+      "transliteration": "Nho ban ma moi thu tien len duoc.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I’m thankful for your steady encouragement.",
+      "vietnamese": "Tôi biết ơn lời động viên bền bỉ của bạn.",
+      "transliteration": "Toi biet on loi dong vien ben bi cua ban.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Thank you for making me feel valued.",
+      "vietnamese": "Cảm ơn vì đã khiến tôi cảm thấy mình được trân trọng.",
+      "transliteration": "Cam Ơn vi da khien toi cam thay minh duoc tran trong.",
+      "category": "Gratitude",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "What pastries pair well with coffee?",
+      "vietnamese": "Bánh nào hợp nhất với cà phê vậy?",
+      "transliteration": "Bánh nào HỢP nhất với cà phê vậy?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Do you have warm bread rolls?",
+      "vietnamese": "Anh cho em hỏi có bánh mì cuộn nóng không?",
+      "transliteration": "Anh cho em hỏi có bánh mì CUỘN nóng không?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Can I get oat milk for latte?",
+      "vietnamese": "Cho tôi sữa yến mạch thay sữa được không?",
+      "transliteration": "Cho tôi SỮA yến mạch thay sữa được không?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Is the strawberry tart fresh today?",
+      "vietnamese": "Bánh tart dâu hôm nay mới làm chưa?",
+      "transliteration": "Bánh tart DÂU hôm nay mới làm chưa?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Can I get a latte with less foam?",
+      "vietnamese": "Cho tôi ly latte ít bọt thôi được không?",
+      "transliteration": "Cho tôi ly latte ÍT bọt thôi được không?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "What’s the nut-free option today?",
+      "vietnamese": "Hôm nay tiệm có món không dùng các loại hạt không?",
+      "transliteration": "Hôm nay tiệm có món không dùng các loại HẠT không?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Do you have matcha cheesecake?",
+      "vietnamese": "Tiệm có cheesecake vị trà xanh không?",
+      "transliteration": "Tiệm có cheesecake vị trà XANH không?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I m just messing with you.",
+      "vietnamese": "Tao đùa thôi mà.",
+      "transliteration": "TAO đùa thôi mà.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Bet, let s do it.",
+      "vietnamese": "Chốt kèo, làm luôn đi.",
+      "transliteration": "CHỐT kèo, làm luôn đi.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "That s a whole red flag.",
+      "vietnamese": "Cái đó đúng là cờ đỏ.",
+      "transliteration": "Cái đó đúng là CỜ đỏ.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "You re being shady, stop.",
+      "vietnamese": "Mày nói vậy là hơi bẩn đấy, thôi đi.",
+      "transliteration": "MÀY nói vậy là hơi bẩn ĐẤY, thôi đi.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I don t buy that story.",
+      "vietnamese": "Tao không tin cái đó đâu.",
+      "transliteration": "TAO không tin cái đó đâu.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Send it, I m down to try.",
+      "vietnamese": "Gửi qua đây, tao thử liền.",
+      "transliteration": "GỬI qua đây, TAO thử liền.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "This is so chaotic, wow.",
+      "vietnamese": "Rối tung rối mù luôn.",
+      "transliteration": "Rối tung rối MÙ luôn.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Happiness is in my morning breath",
+      "vietnamese": "Hạnh phúc nằm trong hơi thở buổi sáng của tôi",
+      "transliteration": "Hạnh PHÚC NẰM trong HƠI THỞ buổi SÁNG của tôi",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I smile before I check my phone",
+      "vietnamese": "Tôi mỉm cười trước khi mở điện thoại",
+      "transliteration": "Tôi MỈM CƯỜI trước khi MỞ điện THOẠI",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Grief can pass, and I can too",
+      "vietnamese": "Nỗi buồn có thể đi qua, và tôi cũng thế",
+      "transliteration": "NỖI BUỒN có THỂ ĐI QUA, và tôi CŨNG THẾ",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I celebrate me, not just results",
+      "vietnamese": "Tôi trân trọng bản thân mình, không chỉ kết quả",
+      "transliteration": "Tôi TRÂN TRỌNG bản THÂN mình, không CHỈ KẾT QUẢ",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Kind words from me count",
+      "vietnamese": "Lời tử tế từ chính tôi cũng có ý nghĩa",
+      "transliteration": "LỜI TỬ TẾ từ CHÍNH tôi CŨNG có Ý NGHĨA",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "I let compliments find their way",
+      "vietnamese": "Tôi cho phép lời khen đi vào đúng chỗ của nó",
+      "transliteration": "Tôi cho PHÉP lời KEN đi vào ĐÚNG chỗ của nó",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "My day brightens when I move slowly",
+      "vietnamese": "Ngày của tôi sáng lên khi tôi đi chậm lại",
+      "transliteration": "Ngày của tôi SÁNG lên khi tôi ĐI chẬM lại",
+      "category": "Happiness",
+      "generated_at": "2026-12-23T00:55:45.411943"
     }
   ],
-  "last_updated": "2026-12-22T02:30:58.264097"
+  "last_updated": "2026-12-23T00:55:45.411943"
 }
