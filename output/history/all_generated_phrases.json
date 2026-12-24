@@ -66527,7 +66527,399 @@
       "transliteration": "Ngày của tôi SÁNG lên khi tôi ĐI chẬM lại",
       "category": "Happiness",
       "generated_at": "2026-12-23T00:55:45.411943"
+    },
+    {
+      "english": "Do you wear a medical alert bracelet?",
+      "vietnamese": "Bạn có đeo vòng cảnh báo y tế không?",
+      "transliteration": "Bạn có đeo vòng cảnh báo y tế không?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Are you taking blood thinners?",
+      "vietnamese": "Bạn có đang dùng thuốc chống đông không?",
+      "transliteration": "Bạn có đang dùng thuốc chống đông không?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Any chance of poisoning or overdose?",
+      "vietnamese": "Có khả năng bị ngộ độc hoặc uống quá liều không?",
+      "transliteration": "Có khả năng bị ngọ độc hoặc uống quá liều không?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Have you inhaled smoke or fumes?",
+      "vietnamese": "Bạn có hít phải khói hoặc hơi hóa chất không?",
+      "transliteration": "Bạn có hít phải khói hoặc hơi hóa chất không?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Can you show me the medicine bottle?",
+      "vietnamese": "Bạn có thể đưa tôi lọ thuốc không?",
+      "transliteration": "Bạn có thể đưa tôi lọ thuốc không?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What is the name of the medicine?",
+      "vietnamese": "Thuốc đó là tên gì?",
+      "transliteration": "Thuốc đó là tên gì?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Do you have an epinephrine pen?",
+      "vietnamese": "Bạn có bút tiêm epinephrine không?",
+      "transliteration": "Bạn có bút tiêm epinephrine không?",
+      "category": "Emergency & Health",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What meaning does this really serve?",
+      "vietnamese": "Cái này đang phục vụ ý nghĩa gì cho bạn?",
+      "transliteration": "CÁi này đang PHỤC VỤ Ý NGHĨa gì cho bạn?",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Can you explain your choice simply?",
+      "vietnamese": "Bạn có thể giải thích lựa chọn của mình thật đơn giản không?",
+      "transliteration": "Bạn có THỂ giải THÍch LỰA CHỌN của mình thật ĐƠN GIẢn không?",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What would you do in a week?",
+      "vietnamese": "Một tuần nữa, bạn sẽ làm gì nếu vẫn là tình huống này?",
+      "transliteration": "MỘt tuần nữa, bạn sẽ LÀm gì nếu VẪn là tình HUỐng này?",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Ask, then check your own bias.",
+      "vietnamese": "Hỏi kỹ, rồi kiểm tra thiên kiến của chính mình.",
+      "transliteration": "HỎi kỹ, rồi KIỂm tra THIÊN KIẾn của CHÍNH mình.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Let your values set the pace.",
+      "vietnamese": "Giá trị của bạn nên dẫn đường cho nhịp sống.",
+      "transliteration": "GIÁ trị của bạn nên DẪN đường cho NHỊP SỐng.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "When to stop? Choose the wiser break.",
+      "vietnamese": "Khi nào nên dừng lại, khi đó mới là thông minh.",
+      "transliteration": "KHI nào NÊN DỪng lại, khi đó MỚI là THÔNG MINH.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What lesson hides inside this conflict?",
+      "vietnamese": "Cuộc xung đột này đang giấu bài học nào cho bạn?",
+      "transliteration": "CUỘc xung đột này đang GIẤU bài HỌC nào cho bạn?",
+      "category": "Wisdom",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "How do you welcome new neighbors?",
+      "vietnamese": "Người ta chào đón hàng xóm mới thế nào vậy?",
+      "transliteration": "Người ta CHÀO đón HÀNG xóm MỚI THẾ nào vậy?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What’s the custom before a festival begins?",
+      "vietnamese": "Trước khi lễ hội bắt đầu, mình thường làm gì?",
+      "transliteration": "Trước khi LỄ hội BẮT đầu, mình THƯỜNG làm gì?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Do people do spring cleaning for luck?",
+      "vietnamese": "Có ai dọn dẹp nhà cửa đón may mắn không?",
+      "transliteration": "Có ai DỌN dẹp NHÀ cửa ĐÓN may MẮN không?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "How do families choose a good date?",
+      "vietnamese": "Nhà mình chọn ngày tốt theo cách nào?",
+      "transliteration": "Nhà mình CHỌN NGÀY tốt theo CÁCH nào?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What do you do at a housewarming?",
+      "vietnamese": "Đi nhận nhà mới thì mang gì theo phong tục?",
+      "transliteration": "Đi NHẬN nhà MỚI thì MANG gì theo PHONG tục?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Is there a traditional greeting for elders?",
+      "vietnamese": "Khi gặp người lớn tuổi, mình chào sao cho đúng?",
+      "transliteration": "Khi GẶP người LỚN tuổi, mình CHÀO SAO cho đúng?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "How do people keep incense offerings fresh?",
+      "vietnamese": "Mình thay hoa và hương thế nào cho đúng nhỉ?",
+      "transliteration": "Mình THAY HOA và HƯƠNG THẾ nào cho đúng nhỉ?",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Stay close, I need your warmth",
+      "vietnamese": "Đừng đi xa, em cần hơi ấm của anh",
+      "transliteration": "Đừng đi xa, em cần HƠI ẤM của anh",
+      "category": "Love",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "I want to build a life together",
+      "vietnamese": "Anh muốn cùng em xây dựng một tương lai",
+      "transliteration": "Anh muốn cùng em xây DỰNG một tương lai",
+      "category": "Love",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Your love makes my world simpler",
+      "vietnamese": "Tình yêu của em làm mọi thứ nhẹ đi",
+      "transliteration": "Tình yêu của em làm mọi THỨ nhẹ đi",
+      "category": "Love",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Can we talk, just for us?",
+      "vietnamese": "Mình nói chuyện nhé, chỉ hai đứa thôi",
+      "transliteration": "Mình nói chuyện nhé, CHỈ hai đứa thôi",
+      "category": "Love",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "I feel chosen, not just loved",
+      "vietnamese": "Em thấy mình được chọn, không phải chỉ được yêu",
+      "transliteration": "Em thấy mình được CHỌN, không phải chỉ được yêu",
+      "category": "Love",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "When you smile, I breathe again",
+      "vietnamese": "Khi anh cười, em thở lại được",
+      "transliteration": "Khi anh CƯỜI, em thở lại được",
+      "category": "Love",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Let me know what you're worried about",
+      "vietnamese": "Em muốn biết anh đang lo điều gì",
+      "transliteration": "Em muốn biết anh đang lo ĐIỀU gì",
+      "category": "Love",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What do you recommend for first-timers?",
+      "vietnamese": "Cho em hỏi món nào hợp khẩu vị nhất ạ.",
+      "transliteration": "Cho em hoi mon nao hop khau vi nhat a.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "I’m allergic to peanuts, by the way.",
+      "vietnamese": "Tôi bị dị ứng đậu phộng, tôi cần tránh giúp.",
+      "transliteration": "Toi bi di ung dau phong, toi can tranh giup.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Is this dish vegetarian?",
+      "vietnamese": "Món này có thuần chay không ạ.",
+      "transliteration": "Mon nay co thuan chay khong a.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Do you have gluten-free options?",
+      "vietnamese": "Nhà hàng có món không chứa gluten không ạ.",
+      "transliteration": "Nha hang co mon khong chua gluten khong a.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Could we get a fork, please?",
+      "vietnamese": "Cho tôi xin một cái nĩa được không ạ.",
+      "transliteration": "Cho toi xin mot cai nia duoc khong a.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Can I get extra lime on the side?",
+      "vietnamese": "Cho tôi xin thêm chanh, để riêng với ạ.",
+      "transliteration": "Cho toi xin them chanh, de rieng voi a.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Please make it less sweet.",
+      "vietnamese": "Cho tôi xin ít ngọt hơn một chút nhé.",
+      "transliteration": "Cho toi xin it ngot hon mot chut nhe.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Which airline is handling this desk?",
+      "vietnamese": "Hãng nào đang phụ trách quầy này ạ?",
+      "transliteration": "Hang nào ĐANG phu trach quay này a?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Can I change my flight date?",
+      "vietnamese": "Cho tôi đổi ngày bay được không ạ?",
+      "transliteration": "Cho tôi DOI ngày bay duoc không a?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "I need assistance with special services",
+      "vietnamese": "Tôi cần hỗ trợ dịch vụ đặc biệt ạ.",
+      "transliteration": "Toi CAN ho tro dich vu dac biet a.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Where is the airline lounge?",
+      "vietnamese": "Sảnh chờ của hãng ở đâu vậy ạ?",
+      "transliteration": "Sanh cho CUA hang o dau vay a?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "How early should I arrive?",
+      "vietnamese": "Tôi nên đến sớm bao nhiêu ạ?",
+      "transliteration": "Toi nen DEN som bao nhieu a?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What documents do I need?",
+      "vietnamese": "Tôi cần mang theo những giấy tờ gì ạ?",
+      "transliteration": "Toi CAN mang theo nhung GIAY to gi a?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "My passport needs checking, where go?",
+      "vietnamese": "Tôi cần kiểm tra hộ chiếu, đi đâu ạ?",
+      "transliteration": "Toi CAN kiem tra ho chieu, DI dau a?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "I feel lucky to be with you.",
+      "vietnamese": "Anh cảm thấy may mắn vì được ở bên em.",
+      "transliteration": "Anh CẢM thấy MAY mắn vì ĐƯỢC Ở bên EM.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What are we eating tonight, love?",
+      "vietnamese": "Tối nay mình ăn gì em nhỉ?",
+      "transliteration": "Tối NAY mình ĂN gì em NHỈ?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Do you like compliments, sweetie?",
+      "vietnamese": "Em có thích những lời khen không, anh hỏi thật.",
+      "transliteration": "Em có THÍCH những LỜI khen KHÔNG, anh HỎI THẬT.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Let me spoil you a little.",
+      "vietnamese": "Anh muốn chiều em một chút thôi.",
+      "transliteration": "Anh MUỐN chiều em MỘT chút THÔI.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Can I hold your hand right now?",
+      "vietnamese": "Em cho anh nắm tay em ngay bây giờ nhé.",
+      "transliteration": "Em CHO anh NẮM tay em NGAY bây GIỜ nhé.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "I want to know your love language.",
+      "vietnamese": "Anh muốn biết em yêu theo cách nào nhất.",
+      "transliteration": "Anh MUỐN BIẾT em YÊU theo CÁCH nào NHẤT.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Tell me what you need from me.",
+      "vietnamese": "Em đang cần anh điều gì nhất, nói anh nghe nhé.",
+      "transliteration": "Em ĐANG CẦN anh ĐIỀU gì NHẤT, nói anh NGHE nhé.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "This place looks amazing tonight",
+      "vietnamese": "Chỗ này tối nay nhìn tuyệt lắm",
+      "transliteration": "CHO nay TOI nay nhin TUYET lam",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Is there a holiday schedule posted?",
+      "vietnamese": "Có lịch lễ hội được dán sẵn không?",
+      "transliteration": "CO lich LE hoi duoc DAN SAN khong",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Where's the stage set for speeches?",
+      "vietnamese": "Sân khấu phát biểu ở đâu vậy?",
+      "transliteration": "SAN khau phat BIEU o dau vay",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Can I get a seat near the front?",
+      "vietnamese": "Cho tôi ngồi gần khu vực phía trước được không?",
+      "transliteration": "CHO toi NGOI GAN khu VUC phia TRUOC duoc khong",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "What time do the games start?",
+      "vietnamese": "Mấy giờ thì bắt đầu phần trò chơi?",
+      "transliteration": "MAY gio thi BAT dau phan TRO CHOI",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "I love the live music, what song is it?",
+      "vietnamese": "Tôi thích nhạc live quá, bài này tên gì vậy?",
+      "transliteration": "toi THICH nhac live QUA, BAI nay TEN gi vay",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T01:02:40.228199"
+    },
+    {
+      "english": "Do they serve vegetarian options here?",
+      "vietnamese": "Ở đây có món chay không?",
+      "transliteration": "o day co MON chay khong",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-24T01:02:40.228199"
     }
   ],
-  "last_updated": "2026-12-23T00:55:45.411943"
+  "last_updated": "2026-12-24T01:02:40.228199"
 }
