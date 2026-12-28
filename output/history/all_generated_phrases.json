@@ -68095,7 +68095,399 @@
       "transliteration": "di ra NGOAI, roi lo AU se DIU di DAN.",
       "category": "Positive Life",
       "generated_at": "2026-12-27T00:16:35.056260"
+    },
+    {
+      "english": "What discounts are for members?",
+      "vietnamese": "Mình được giảm giá gì khi là hội viên?",
+      "transliteration": "Mình ĐƯỢC giảm giá gì khi LÀ hội viên?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Is there a student discount here?",
+      "vietnamese": "Ở đây có giảm cho sinh viên không?",
+      "transliteration": "Ở đây CÓ giảm cho sinh VIÊN không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Do you have price quotes online?",
+      "vietnamese": "Bạn có báo giá nhanh trên mạng không?",
+      "transliteration": "Bạn CÓ báo giá NHANH trên mạng không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Do you accept mobile payments?",
+      "vietnamese": "Cửa hàng có nhận thanh toán qua ví điện tử không?",
+      "transliteration": "Cửa hàng CÓ NHẬN thanh toán qua ví điện tử không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Do you offer free shipping over a limit?",
+      "vietnamese": "Đơn bao nhiêu thì được miễn phí vận chuyển?",
+      "transliteration": "Đơn bao NHIÊU thì ĐƯỢC miễn PHÍ vận chuyển?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "How fast do prices change here?",
+      "vietnamese": "Giá ở đây thay đổi nhanh không?",
+      "transliteration": "Giá ở đây thay ĐỔI nhanh không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Can I request an invoice receipt?",
+      "vietnamese": "Mình xin hóa đơn VAT được không?",
+      "transliteration": "Mình XIN hóa ĐƠN VAT ĐƯỢC không?",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I sent a text, did you get it?",
+      "vietnamese": "Tôi nhắn tin rồi, bạn có nhận được không?",
+      "transliteration": "Tôi nhắn tin rồi, bạn có nhận được không?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Are you on your way now?",
+      "vietnamese": "Bạn đang đi tới chưa?",
+      "transliteration": "Bạn đang đi tới chưa?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I need to reach you right away.",
+      "vietnamese": "Tôi cần liên lạc với bạn ngay bây giờ.",
+      "transliteration": "Tôi cần liên lạc với bạn ngay bây giờ.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Sorry, I lost service for a minute.",
+      "vietnamese": "Xin lỗi, tôi vừa mất sóng một chút.",
+      "transliteration": "Xin lỗi, tôi vừa mất sóng một chút.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Did you see my message yesterday?",
+      "vietnamese": "Hôm qua bạn có xem tin nhắn của tôi không?",
+      "transliteration": "Hôm qua bạn có xem tin nhắn của tôi không?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Can we reschedule our call?",
+      "vietnamese": "Mình đổi lịch cuộc gọi được không?",
+      "transliteration": "Mình đổi lịch cuộc gọi được không?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I’m calling about today’s change.",
+      "vietnamese": "Tôi gọi về việc thay đổi hôm nay đây.",
+      "transliteration": "Tôi gọi về việc thay đổi hôm nay đây.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Hi, I’m here for you",
+      "vietnamese": "Chào anh, em đến vì anh đây.",
+      "transliteration": "Chào ANH, em đến VÌ ANH đây.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Hello, thanks for coming in",
+      "vietnamese": "Xin chào, cảm ơn anh đã ghé vào.",
+      "transliteration": "Xin CHÀO, cảm ƠN anh đã ghé VÀO.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Are you ready to meet?",
+      "vietnamese": "Anh đã sẵn sàng gặp chưa?",
+      "transliteration": "Anh đã SẴN SÀNG gặp CHƯA?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Great, let’s go say hi",
+      "vietnamese": "Tuyệt, mình đi chào nhau nhé.",
+      "transliteration": "TUYỆT, mình đi CHÀO nhau NHÉ.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I’m glad we finally connected",
+      "vietnamese": "Mình rất vui vì cuối cùng cũng gặp được nhau.",
+      "transliteration": "Mình RẤT vui vì CUỐI CÙNG cũng gặp ĐƯỢC nhau.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Would you like a handshake?",
+      "vietnamese": "Mình bắt tay được không anh?",
+      "transliteration": "Mình BẮT tay được KHÔNG anh?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "How can I help you today?",
+      "vietnamese": "Hôm nay tôi có thể giúp gì cho anh ạ?",
+      "transliteration": "Hôm NAY tôi có THỂ giúp GÌ cho anh ạ?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Thank you for giving me grace.",
+      "vietnamese": "Cảm ơn anh",
+      "transliteration": "CAM on anh/ch! da cho toi co hoi lam lai",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I accept your forgiveness, truly.",
+      "vietnamese": "Tôi chấp nhận sự tha thứ của anh",
+      "transliteration": "toi chap nhan su THA THU cua anh/ch! that long",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I’m sorry, I’ll handle it better.",
+      "vietnamese": "Em xin lỗi, em sẽ làm tốt hơn từ giờ.",
+      "transliteration": "Em xin loi, EM se lam tot hon tu gio",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Can we put it behind us?",
+      "vietnamese": "Mình gác chuyện đó lại được không?",
+      "transliteration": "minh gac CHUYEN do lai duoc khong",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I’ll stop and listen next time.",
+      "vietnamese": "Lần sau em sẽ dừng lại, lắng nghe hơn.",
+      "transliteration": "Lan sau em se dung lai, LANG nghe hon",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I’m owning my mistake, no excuses.",
+      "vietnamese": "Em nhận lỗi của mình, không bào chữa nữa.",
+      "transliteration": "EM nhan loi cua minh, khong BAO CHUA nua",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Let’s heal, not keep replaying it.",
+      "vietnamese": "Mình chữa lành thôi, đừng lặp lại nữa.",
+      "transliteration": "minh CHUA LANH thoi, dung lap lai nua",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Celebrate your effort, not just the grade.",
+      "vietnamese": "Hãy khen nỗ lực của bạn, không chỉ điểm số.",
+      "transliteration": "Hãy khen NỖ LỰC của bạn, không chỉ ĐIỂM SỐ.",
+      "category": "Success",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "You’re building real skill, day by day.",
+      "vietnamese": "Bạn đang xây kỹ năng thật từng ngày.",
+      "transliteration": "Bạn đang xây KỸ NĂNG thật từng NGÀY.",
+      "category": "Success",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Keep your standards high, go steady.",
+      "vietnamese": "Giữ tiêu chuẩn cao, làm chậm mà chắc nhé.",
+      "transliteration": "Giữ TIÊU CHUẨN cao, làm chậm mà CHẮC nhé.",
+      "category": "Success",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Small steps still move the future.",
+      "vietnamese": "Những bước nhỏ vẫn đẩy tương lai về phía trước.",
+      "transliteration": "Những BƯỚC nhỏ vẫn đẩy TƯƠNG LAI về phía trước.",
+      "category": "Success",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Today, finish strong, then rest.",
+      "vietnamese": "Hôm nay làm xong thật vững, rồi nghỉ ngơi nhé.",
+      "transliteration": "Hôm nay làm XONG thật vững, rồi NGHỈ NGƠI nhé.",
+      "category": "Success",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Answer first, then refine your words.",
+      "vietnamese": "Trả lời trước, rồi chỉnh lại câu chữ sau.",
+      "transliteration": "Trả lời TRƯỚC, rồi CHỈNH lại CÂU chữ sau.",
+      "category": "Success",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "You’re proving it works with practice.",
+      "vietnamese": "Bạn đang chứng minh điều đó bằng luyện tập.",
+      "transliteration": "Bạn đang CHỨNG MINH điều đó bằng LUYỆN tập.",
+      "category": "Success",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I can handle the hard parts.",
+      "vietnamese": "Tôi có thể vượt qua phần khó khăn.",
+      "transliteration": "Tôi có thể VƯỢT qua PHẦN khó khăn.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Stay steady, even when it hurts.",
+      "vietnamese": "Cứ vững vàng, dù có lúc đau.",
+      "transliteration": "Cứ VỮNG VÀNG, dù có lúc ĐAU.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "My pace is valid, not slow.",
+      "vietnamese": "Nhịp của tôi đúng, không phải chậm.",
+      "transliteration": "NHỊP của tôi ĐÚNG, không phải CHẬM.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I won’t spiral, I’ll choose action.",
+      "vietnamese": "Tôi sẽ không lao vào vòng xoáy, tôi chọn hành động.",
+      "transliteration": "Tôi sẽ không LAO vào VÒNG XOÁY, tôi CHỌN hành động.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "One uncomfortable truth, then I move.",
+      "vietnamese": "Một sự thật khó nghe, rồi tôi bước tiếp.",
+      "transliteration": "Một sự THẬT khó nghe, rồi tôi BƯỚC tiếp.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I protect my focus, not just my time.",
+      "vietnamese": "Tôi bảo vệ sự tập trung của mình, không chỉ thời gian.",
+      "transliteration": "Tôi bảo VỆ sự tập TRUNG của mình, không chỉ THỜI GIAN.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I can start small and still win.",
+      "vietnamese": "Tôi có thể bắt đầu thật nhỏ mà vẫn chiến thắng.",
+      "transliteration": "Tôi có thể BẮT đầu thật NHỎ mà vẫn CHIẾN THẮNG.",
+      "category": "Strength",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I show up, even if late.",
+      "vietnamese": "Mình vẫn đến, dù có trễ.",
+      "transliteration": "Mình VẪN ĐẾN, DÙ CÓ TRỄ.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I ask, and I trust the answer.",
+      "vietnamese": "Mình hỏi, rồi mình tin vào câu trả lời.",
+      "transliteration": "Mình HỎI, RỒI MÌNH TIN VÀO CÂU TRẢ LỜI.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I don't rush my confidence.",
+      "vietnamese": "Mình không vội vàng ép bản thân phải tự tin.",
+      "transliteration": "Mình KHÔNG VỘI VÀNG ÉP BẢN THÂN PHẢI TỰ TIN.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I speak slowly, and mean it.",
+      "vietnamese": "Mình nói chậm, và mình nói điều mình muốn.",
+      "transliteration": "Mình NÓI CHẬM, VÀ MÌNH NÓI ĐIỀU MÌNH MUỐN.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "My boundaries protect my peace.",
+      "vietnamese": "Ranh giới của mình bảo vệ sự bình yên.",
+      "transliteration": "Ranh GiỚI CỦA MÌNH BẢO VỆ SỰ BÌNH YÊN.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I keep my calm when questions hit.",
+      "vietnamese": "Khi bị hỏi dồn, mình vẫn bình tĩnh.",
+      "transliteration": "Khi BỊ HỎI DỒN, MÌNH VẪN BÌNH TĨNH.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I learn fast by being honest.",
+      "vietnamese": "Mình tiến nhanh nhờ dám thật lòng.",
+      "transliteration": "Mình TIẾN NHANH NHỜ DÁM THẬT LÒNG.",
+      "category": "Confidence",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I need this approved today, please.",
+      "vietnamese": "Tôi cần được duyệt việc này hôm nay, làm ơn.",
+      "transliteration": "Tôi cần ĐƯỢC duyệt việc này HÔM nay, làm ơn.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Can you hold the meeting room?",
+      "vietnamese": "Bạn giữ giúp phòng họp được không?",
+      "transliteration": "Bạn giữ giúp PHÒNG họp được không?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I’ll join in five minutes.",
+      "vietnamese": "Tôi vào họp sau năm phút nữa.",
+      "transliteration": "Tôi vào họp SAU năm phút nữa.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Let’s revisit the document version.",
+      "vietnamese": "Chúng ta xem lại phiên bản tài liệu nhé.",
+      "transliteration": "Chúng ta xem LẠI phiên bản tài LIỆU nhé.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Where’s the printer toner?",
+      "vietnamese": "Hộp mực máy in để ở đâu?",
+      "transliteration": "Hộp MỰC máy IN để ở đâu?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "I’m setting up my workspace now.",
+      "vietnamese": "Giờ tôi đang sắp xếp chỗ làm việc.",
+      "transliteration": "Giờ tôi ĐANG sắp xếp CHỖ làm việc.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T00:27:31.259922"
+    },
+    {
+      "english": "Can you scan this for me?",
+      "vietnamese": "Bạn scan giúp tôi tài liệu này nhé.",
+      "transliteration": "Bạn SCAN giúp tôi tài LIỆU này nhé.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-28T00:27:31.259922"
     }
   ],
-  "last_updated": "2026-12-27T00:16:35.056260"
+  "last_updated": "2026-12-28T00:27:31.259922"
 }
