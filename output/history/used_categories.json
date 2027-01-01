@@ -1703,7 +1703,39 @@
     {
       "category": "Balance",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Self Improvement",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Feelings & Emotions",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Joy",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Patience",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T01:28:41.513500"
+  "last_updated": "2027-01-01T01:47:20.975958"
 }
