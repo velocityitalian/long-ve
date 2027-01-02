@@ -70055,7 +70055,399 @@
       "transliteration": "Ta se XU LY DAN DAN, khong VOI.",
       "category": "Patience",
       "generated_at": "2027-01-01T01:47:20.929852"
+    },
+    {
+      "english": "Hope keeps knocking, I answer.",
+      "vietnamese": "Hy vọng gõ cửa, mình mở ra.",
+      "transliteration": "Hy vọng gõ cửa, mình mở ra.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I’m choosing hope over fear tonight.",
+      "vietnamese": "Tối nay, mình chọn hy vọng hơn nỗi sợ.",
+      "transliteration": "Tối nay, mình chọn hy vọng hơn nỗi sợ.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Let it hurt, and still hope.",
+      "vietnamese": "Nó đau vậy thôi, nhưng mình vẫn hy vọng.",
+      "transliteration": "Nó đau vậy thôi, nhưng mình vẫn hy vọng.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I can wait, but not give up.",
+      "vietnamese": "Mình có thể chờ, nhưng không buông.",
+      "transliteration": "Mình có thể chờ, nhưng không buông.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Hope says, breathe, then try again.",
+      "vietnamese": "Hy vọng nhắc mình thở nhẹ, rồi làm lại.",
+      "transliteration": "Hy vọng nhắc mình thở nhẹ, rồi làm lại.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I trust small steps can matter.",
+      "vietnamese": "Mình tin những bước nhỏ sẽ có ý nghĩa.",
+      "transliteration": "Mình tin những bước nhỏ sẽ có ý nghĩa.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Even now, I’m rooting for better.",
+      "vietnamese": "Dù bây giờ, mình vẫn mong mọi thứ tốt hơn.",
+      "transliteration": "Dù bây giờ, mình vẫn mong mọi thứ tốt hơn.",
+      "category": "Hope",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Set one small growth target today",
+      "vietnamese": "Chọn một mục tiêu phát triển nhỏ hôm nay",
+      "transliteration": "Chọn mỘt mỤc tiÊu PHÁT triỂn nhỎ hôm nay",
+      "category": "Growth",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Learn by shipping, not waiting",
+      "vietnamese": "Cứ đưa ra thử nghiệm, đừng chờ hoàn hảo",
+      "transliteration": "Cứ đƯa ra thỬ nghiỆm, đừng chỜ hoÀn hẢo",
+      "category": "Growth",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Upgrade one phrase you always use",
+      "vietnamese": "Thay một câu quen dùng bằng câu mới",
+      "transliteration": "Thay mỘt cÂu quen dÙng bẰng cÂu mỚi",
+      "category": "Growth",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Turn uncertainty into a question",
+      "vietnamese": "Gặp chỗ không chắc, hãy hỏi thẳng",
+      "transliteration": "GẶp chỖ khÔng chẮc, hÃy hỎi thẲng",
+      "category": "Growth",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Ask for clarity before you decide",
+      "vietnamese": "Muốn quyết cho đúng, hãy xin làm rõ trước",
+      "transliteration": "MuỐn quyẾt cho ĐÚng, hÃy xin lÀm RÕ trƯỚc",
+      "category": "Growth",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Practice at real speed, slowly first",
+      "vietnamese": "Nói chậm để chắc, rồi tăng tốc dần",
+      "transliteration": "NÓi chẬm đỂ chẮc, rỒi tĂng tỐc dẦn",
+      "category": "Growth",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Build momentum with a five-minute start",
+      "vietnamese": "Chỉ cần mở bài trong năm phút là đã đi rồi",
+      "transliteration": "ChỈ cẦn mỞ bÀi trong năm phÚt lÀ đÃ đi rỒi",
+      "category": "Growth",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Do you have free Wi-Fi here?",
+      "vietnamese": "Khách sạn mình có Wi-Fi miễn phí không?",
+      "transliteration": "Khách sạn mình có Wi-Fi miễn phí không?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "What’s the best room type for me?",
+      "vietnamese": "Loại phòng nào phù hợp nhất với tôi?",
+      "transliteration": "Loại phòng nào phù hợp nhất với tôi?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Can I get a quieter room, please?",
+      "vietnamese": "Cho tôi một phòng yên tĩnh hơn được không?",
+      "transliteration": "Cho tôi một phòng yên tĩnh hơn được không?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Is there air conditioning in the room?",
+      "vietnamese": "Phòng có máy lạnh không?",
+      "transliteration": "Phòng có máy lạnh không?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Do you provide bottled water daily?",
+      "vietnamese": "Khách sạn có phát nước suối hằng ngày không?",
+      "transliteration": "Khách sạn có phát nước suối hàng ngày không?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Do you have non-smoking rooms available?",
+      "vietnamese": "Mình có thể đặt phòng không hút thuốc được không?",
+      "transliteration": "Mình có thể đặt phòng không hút thuốc được không?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Can I store my luggage after check-out?",
+      "vietnamese": "Sau khi trả phòng, khách sạn có giữ hành lý giúp tôi không?",
+      "transliteration": "Sau khi trả phòng, khách sạn có giữ hành lý giúp tôi không?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Show me how to stretch my calves.",
+      "vietnamese": "Bạn chỉ mình cách giãn cơ bắp chân nhé.",
+      "transliteration": "BẠn chỈ mÌnh cÁch giÃn cƠ bẮp chÂn nHÉ.",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "My knees feel sore after lunges.",
+      "vietnamese": "Gối của mình bị đau sau khi tập squat dạng lunge.",
+      "transliteration": "GỐi cỦa mÌnh bỊ Đau sau khi tẬp squat dẠng lunge.",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I lost my breath on that hill.",
+      "vietnamese": "Mình hụt hơi khi chạy lên dốc rồi.",
+      "transliteration": "MÌnh hỤt hƠi khi chẠy lÊn dỐc rỒi.",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Can you teach me battle rope basics?",
+      "vietnamese": "Bạn dạy mình kỹ thuật cơ bản với dây battle rope được không?",
+      "transliteration": "BẠn dẠy mÌnh kỸ thuẬt cƠ bẢn vỚi dÂy battle rope Được khÔng?",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I’m keeping my shoulders down.",
+      "vietnamese": "Mình giữ vai thấp xuống nhé.",
+      "transliteration": "MÌnh giỮ vai thẤp xuỐng nHÉ.",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Tell me the right pace today.",
+      "vietnamese": "Hôm nay bạn cho mình biết nhịp chạy đúng với nhé.",
+      "transliteration": "HÔm nay bẠn cho mÌnh biẾt nhỊp chẠy ĐÚng vỚi nHÉ.",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I want safer form for overhead press.",
+      "vietnamese": "Mình muốn tập đẩy vai trên cao cho đúng và an toàn.",
+      "transliteration": "MÌnh muỐn tẬp đẨy vai trÊn cao cho ĐÚng vÀ an TOÀn.",
+      "category": "Sports & Fitness",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Start with gratitude, not comparison",
+      "vietnamese": "Bắt đầu bằng lòng biết ơn, đừng so sánh",
+      "transliteration": "Bat DAU bang long BIEt on, dung SO sanh",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I choose clarity over chaos today",
+      "vietnamese": "Hôm nay, tôi chọn sự rõ ràng hơn hỗn loạn",
+      "transliteration": "Hom NAY, toi CHON su RO rang HON HON loan",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Make room for joy in your day",
+      "vietnamese": "Tạo chỗ cho niềm vui xen vào lịch ngày của bạn",
+      "transliteration": "TAo CHO cho niem vui xen VAO lich NGAY cua ban",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I talk to myself with respect",
+      "vietnamese": "Tôi nói với bản thân bằng sự tôn trọng",
+      "transliteration": "ToI NOI voi ban THAN bang su ton TRONG",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Small wins count more than you think",
+      "vietnamese": "Những chiến thắng nhỏ vẫn có giá trị lớn",
+      "transliteration": "Nhung CHIEN thang nHO van CO gia TRi lon",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Keep going, one kind minute at a time",
+      "vietnamese": "Cứ tiếp tục thôi, một phút tử tế một lúc",
+      "transliteration": "Cu TIEp tuc thoi, MỘt PHUT tu TE MỘt luc",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Let your yes be real, not forced",
+      "vietnamese": "Hãy để lời đồng ý của bạn thật lòng, không gượng ép",
+      "transliteration": "Hay de loi dong Y cua ban THAT long, khong GUong EP",
+      "category": "Positive Life",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Pick one weird material, start today.",
+      "vietnamese": "Chọn một vật liệu lạ thôi, bắt đầu ngay đi.",
+      "transliteration": "Chon mot vat lieu la thoi, bat dau NGAY di.",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "What if you design for strangers?",
+      "vietnamese": "Nếu mình thiết kế cho người lạ thì sao?",
+      "transliteration": "Neu minh thiet ke cho nguoi LA thi sao?",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Make it, then ask why it works.",
+      "vietnamese": "Làm xong rồi hỏi vì sao nó hoạt động.",
+      "transliteration": "Lam xong roi hoi VI SA no hoat dong.",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Switch roles, you are the customer.",
+      "vietnamese": "Đổi vai đi, bây giờ bạn là khách hàng.",
+      "transliteration": "Doi vai DI, bay gio ban la khach HANG.",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Turn silence into a new idea.",
+      "vietnamese": "Hãy để một khoảng im lặng, rồi ý tưởng sẽ tới.",
+      "transliteration": "Hay de mot khoang IM lang, roi y TUONG se toi.",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Build a mood board from your trash.",
+      "vietnamese": "Làm bảng mood từ những thứ bạn vừa vứt bỏ.",
+      "transliteration": "Lam bang mood tu nhung thu ban VUA vut bo.",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Describe it using only verbs.",
+      "vietnamese": "Mô tả nó chỉ bằng động từ thôi.",
+      "transliteration": "Mo ta no CHI bang dong TU thoi.",
+      "category": "Creativity",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I sketch while waiting for coffee.",
+      "vietnamese": "Tôi phác thảo trong lúc chờ cà phê,.",
+      "transliteration": "Tôi PHÁC THẢO trong lúc CHỜ cà phê,",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I join a weekend hiking group.",
+      "vietnamese": "Tôi tham gia nhóm đi bộ đường dài cuối tuần.",
+      "transliteration": "Tôi THAM GIA nhóm đi bộ ĐƯỜNG DÀI cuối tuần",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I learn simple magic tricks.",
+      "vietnamese": "Tôi tập một vài trò ảo thuật đơn giản.",
+      "transliteration": "Tôi TẬP một vài TRÒ ẢO THUẬT đơn giản",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I practice Vietnamese cooking with friends.",
+      "vietnamese": "Tôi nấu món Việt cùng bạn bè vào cuối tuần.",
+      "transliteration": "Tôi NẤU món Việt CÙNG bạn bè vào cuối tuần",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I write postcards when I travel.",
+      "vietnamese": "Tôi viết bưu thiếp khi đi du lịch, gửi cho người thân.",
+      "transliteration": "Tôi VIẾT bưu THIẾP khi đi DU LỊCH, GỬI cho người thân",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I try karaoke songs in English.",
+      "vietnamese": "Tôi hát karaoke các bài tiếng Anh, lúc rảnh.",
+      "transliteration": "Tôi HÁT karaoke các BÀI TIẾNG Anh, lúc rảnh",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I sort photos into little albums.",
+      "vietnamese": "Tôi sắp xếp ảnh vào từng album nhỏ.",
+      "transliteration": "Tôi sắp XẾP ảnh vào TỪNG album nhỏ",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "How much is the daily ATM limit?",
+      "vietnamese": "Giới hạn rút tiền mỗi ngày là bao nhiêu ạ?",
+      "transliteration": "Gioi HAN rut tien moi NGAY la bao nhieu a?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I need a statement for my account.",
+      "vietnamese": "Tôi cần sao kê tài khoản của tôi ạ.",
+      "transliteration": "Toi CAN sao KE tai KHOAN cua toi a.",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Can I pay bills here today?",
+      "vietnamese": "Ngân hàng mình có thu hộ hóa đơn hôm nay không ạ?",
+      "transliteration": "Ngan HANG minh COU THU HO HOA DON hom nay khong a?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "I forgot my password, what now?",
+      "vietnamese": "Tôi quên mật khẩu ngân hàng số rồi, giờ phải làm sao ạ?",
+      "transliteration": "Toi quen MAT KHAU ngan HANG so roi, gio phai LAM sao a?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "What are your branch opening hours?",
+      "vietnamese": "Giờ làm việc của chi nhánh mình là mấy giờ đến mấy giờ ạ?",
+      "transliteration": "Gio lam VIEC cua CHI NHANH minh la may gio den may gio a?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "Can I apply for a credit card?",
+      "vietnamese": "Mình có thể làm thẻ tín dụng ở đây không ạ?",
+      "transliteration": "Minh CO the lam THE tin DUNG o day khong a?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T01:47:45.306507"
+    },
+    {
+      "english": "How do I link my card to app?",
+      "vietnamese": "Làm sao để liên kết thẻ với ứng dụng ngân hàng ạ?",
+      "transliteration": "LAM sao de LIEN KET the voi UNG DUNG ngan HANG a?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T01:47:45.306507"
     }
   ],
-  "last_updated": "2027-01-01T01:47:20.929852"
+  "last_updated": "2027-01-02T01:47:45.306507"
 }
